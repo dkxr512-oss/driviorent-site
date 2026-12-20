@@ -444,7 +444,7 @@ function render(){
   const freeNow = CARS.reduce((n,c)=>n+c.units.filter(u=>AV[u.plate]?.status==='available').length,0);
   document.getElementById('sum').textContent = Object.keys(AV).length ? `${freeNow} of 9 cars available today.` : 'Nine cars. Ask us for availability.';
   document.getElementById('heroTag').innerHTML = Object.keys(AV).length ? `<b>${freeNow} cars available today</b><b>From 350 € / day</b>` : '<b>From 350 € / day</b>';
-  document.getElementById('demo').hidden = live;
+  document.getElementById('demo').hidden = live || /driviorent\.com$/.test(location.hostname);
 }
 function applyFilter(){
   document.getElementById('fAll').setAttribute('aria-pressed', state.filter==='all');
