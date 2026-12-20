@@ -233,8 +233,8 @@ footer .base a{text-decoration:none;margin-left:16px}
 const FLEXI_URL = 'https://flexi-crm.pro/api/public/lux-fleet';
 const WA = '33759709887';
 const CARS = [
-  {id:'urus', btn:'urus', side:'front', inside:'int-urus', brand:'Lamborghini', model:'Urus SE', variant:'Arancio', year:2025, word:'URUS', acc:'#ff7a00', img:'urus', snd:'audio/urus-start.mp3', px:[1195,457], wheels:[[178,255,136,68.0,68.0,90,[["disc",1],["cal",0],["spk",1]]],[883,254,138,69.0,69.0,91,[["disc",1],["cal",0],["spk",1]]]], len:5.12, price:1250,
-   specs:[['Top speed','312 km/h'],['0–100 km/h','3.4 s'],['Power','800 hp']], units:[{plate:'YM 9738'}]},
+  {id:'urus', btn:'urus', side:'front', inside:'int-urus', brand:'Lamborghini', model:'Urus', variant:'Arancio', year:2025, word:'URUS', acc:'#ff7a00', img:'urus', snd:'audio/urus-start.mp3', px:[1195,457], wheels:[[178,255,136,68.0,68.0,90,[["disc",1],["cal",0],["spk",1]]],[883,254,138,69.0,69.0,91,[["disc",1],["cal",0],["spk",1]]]], len:5.12, price:1250,
+   specs:[['Top speed','305 km/h'],['0–100 km/h','3.6 s'],['Power','650 hp']], units:[{plate:'YM 9738'}]},
   {id:'g63-emerald', btn:'amg', side:'front', inside:'int-g63', brand:'Mercedes-AMG', model:'G 63', variant:'Emerald Green', year:2024, word:'G 63', acc:'#0d4636', img:'g63-emerald', px:[1080,502], wheels:[[153,308,140,70.0,70.0,92,[["spk",1]]],[809,311,134,67.0,67.0,88,[["spk",1]]]], len:4.87, price:750,
    specs:[['Top speed','220 km/h'],['0–100 km/h','4.5 s'],['Power','585 hp']], units:[{plate:'TU 6333'}]},
   {id:'g63-black', btn:'amg', side:'front', inside:'int-g63', brand:'Mercedes-AMG', model:'G 63', variant:'Obsidian', year:2026, word:'G 63', acc:'#1b1c1e', img:'g63-black', px:[1098,511], wheels:[[165,317,136,68.0,68.0,90,[["spk",1]]],[822,314,142,71.0,71.0,94,[["spk",1]]]], len:4.87, price:750,
@@ -242,15 +242,15 @@ const CARS = [
   {id:'porsche', btn:'porsche', side:'back', inside:'int-porsche', brand:'Porsche', model:'911 Carrera', variant:'Cabriolet', year:2026, word:'911', acc:'#2a2b2e', img:'porsche', px:[1190,397], wheels:[[218,200,136,68.0,68.0,90,[["disc",1],["cal",0],["spk",1]]],[858,205,130,65.0,65.0,86,[["disc",1],["cal",0],["spk",1]]]], len:4.54, price:null,
    specs:[['Top speed','291 km/h'],['0–100 km/h','4.3 s'],['Power','394 hp']], units:[{plate:'M OJ 491'}]},
   {btn:'mb', side:'front', id:'vclass-740', inside:'int-v-white-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'White leather', year:2026, trim:'White leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
-   specs:[['Seats','7'],['Interior','White leather'],['Ideal for','Transfers']], units:[{plate:'M TO 740'}]},
+   specs:[['Seats','8'],['Interior','White leather'],['Ideal for','Transfers']], units:[{plate:'M TO 740'}]},
   {btn:'mb', side:'front', id:'vclass-976', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
-   specs:[['Seats','7'],['Interior','Black leather'],['Ideal for','Transfers']], units:[{plate:'M QP 976'}]},
+   specs:[['Seats','8'],['Interior','Black leather'],['Ideal for','Transfers']], units:[{plate:'M QP 976'}]},
   {btn:'mb', side:'front', id:'vclass-192', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
-   specs:[['Seats','7'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M CO 192'}]},
+   specs:[['Seats','8'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M CO 192'}]},
   {btn:'mb', side:'front', id:'vclass-179', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
-   specs:[['Seats','7'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M PO 179'}]},
+   specs:[['Seats','8'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M PO 179'}]},
   {btn:'mb', side:'front', id:'vclass-386', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
-   specs:[['Seats','7'],['Interior','On request'],['Ideal for','Transfers']], units:[{plate:'M LO 386'}]}
+   specs:[['Seats','8'],['Interior','Black leather'],['Ideal for','Transfers']], units:[{plate:'M LO 386'}]}
 ];
 
 // Dates (local, never UTC)
