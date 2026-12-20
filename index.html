@@ -2,21 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>/* language: a saved choice wins; otherwise a French phone/browser opening the English page goes to /fr/ */
-(function(){try{var here=location.pathname.indexOf('/fr')===0?'fr':'en',saved=localStorage.getItem('lang'),
+<script>/* language: a saved choice wins; otherwise a French or Russian phone/browser opening the English page goes to /fr/ or /ru/ */
+(function(){try{var p=location.pathname,here=p.indexOf('/fr')===0?'fr':p.indexOf('/ru')===0?'ru':'en',saved=localStorage.getItem('lang'),
 bot=/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent),
 dev=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase(),
-want=saved||(here==='en'&&dev.indexOf('fr')===0?'fr':here);
-if(!bot&&want!==here)location.replace((want==='fr'?'/fr/':'/')+location.search+location.hash);}catch(e){}})();</script>
+want=saved||(here==='en'?(dev.indexOf('fr')===0?'fr':dev.indexOf('ru')===0?'ru':'en'):here);
+if(!bot&&want!==here)location.replace((want==='en'?'/':'/'+want+'/')+location.search+location.hash);}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DRIVIO · Luxury Car Rental on the French Riviera</title>
 <meta name="description" content="Lamborghini Urus, Mercedes G 63, Porsche 911 and V-Class delivered to your hotel, villa or airport in Monaco, Nice, Cannes and Saint-Tropez. Book on WhatsApp.">
 <link rel="canonical" href="https://driviorent.com/">
 <link rel="alternate" hreflang="en" href="https://driviorent.com/">
 <link rel="alternate" hreflang="fr" href="https://driviorent.com/fr/">
+<link rel="alternate" hreflang="ru" href="https://driviorent.com/ru/">
 <link rel="alternate" hreflang="x-default" href="https://driviorent.com/">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ru_RU">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DRIVIO">
 <meta property="og:url" content="https://driviorent.com/">
@@ -65,12 +67,13 @@ nav .lang a{padding:8px 10px;border-radius:999px;text-decoration:none;opacity:.5
 nav .lang a:hover{opacity:.85}
 nav .lang a[aria-current]{opacity:1;background:color-mix(in srgb,var(--ink) 8%,transparent)}
 nav.top .lang a[aria-current]{background:rgba(248,248,220,.14)}
-@media(max-width:760px){nav .links{display:none}nav .lang{margin-left:auto}nav .wrap{gap:12px}}
+nav .logo small{white-space:nowrap}
+@media(max-width:760px){nav .links{display:none}nav .lang{margin-left:auto}nav .wrap{gap:10px}nav .lang a{padding:8px 7px}}
 </style>
 <nav class="top" id="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="DRIVIO home"><svg class="lg" viewBox="0 0 1165 181" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M115.95 178.92 L120.46 178.63 L124.94 178.12 L129.39 177.40 L134.35 176.35 L138.71 175.19 L142.99 173.83 L147.73 172.05 L151.84 170.27 L156.36 168.03 L160.26 165.84 L164.05 163.48 L167.71 160.93 L171.66 157.87 L175.03 154.97 L178.24 151.92 L181.66 148.31 L184.53 144.95 L187.54 141.01 L190.03 137.39 L192.32 133.65 L194.43 129.80 L196.33 125.87 L198.04 121.84 L199.70 117.23 L200.96 113.06 L202.01 108.83 L202.83 104.56 L203.50 99.71 L203.86 95.38 L204.00 90.50 L203.89 86.16 L203.54 81.65 L172.43 81.65 L172.78 84.95 L172.97 88.52 L172.98 92.09 L172.83 95.26 L172.49 98.81 L171.97 102.34 L171.26 105.84 L170.48 108.90 L169.56 111.92 L168.36 115.26 L166.98 118.52 L165.44 121.70 L163.74 124.78 L161.87 127.75 L160.09 130.31 L157.94 133.06 L155.66 135.68 L153.24 138.17 L150.99 140.26 L148.34 142.47 L145.58 144.52 L143.04 146.20 L140.09 147.93 L137.40 149.32 L134.30 150.72 L131.49 151.81 L128.27 152.86 L125.00 153.71 L122.06 154.31 L118.72 154.81 L115.37 155.10 L112.00 155.20 L31.00 155.20 L31.00 81.65 L2.00 81.65 L2.00 179.00 L112.00 179.00ZM200.04 64.81 L198.43 60.17 L197.42 57.64 L196.33 55.13 L195.17 52.66 L193.92 50.23 L192.60 47.83 L191.20 45.47 L188.50 41.33 L186.89 39.10 L185.22 36.91 L183.47 34.78 L181.66 32.69 L179.79 30.67 L177.85 28.69 L174.20 25.29 L172.09 23.49 L169.93 21.75 L167.71 20.07 L165.43 18.46 L163.11 16.91 L160.74 15.44 L156.36 12.97 L153.87 11.70 L151.34 10.50 L148.77 9.37 L146.16 8.33 L143.52 7.36 L140.86 6.47 L137.62 5.50 L134.35 4.65 L131.61 4.03 L128.28 3.40 L124.94 2.88 L121.58 2.48 L118.20 2.20 L114.82 2.04 L112.00 2.00 L2.00 2.00 L2.00 67.49 L31.00 67.49 L31.00 25.80 L112.75 25.80 L115.74 25.92 L118.72 26.19 L122.06 26.69 L125.00 27.29 L128.99 28.36 L132.55 29.58 L136.03 31.03 L139.43 32.71 L142.72 34.60 L145.89 36.70 L148.94 39.01 L151.84 41.51 L154.60 44.19 L157.20 47.05 L159.62 50.07 L161.87 53.25 L163.93 56.56 L165.80 60.00 L167.46 63.56 L169.01 67.49 L200.84 67.49ZM420.47 109.57 L422.65 109.22 L424.80 108.71 L426.91 108.05 L428.62 107.37 L430.62 106.43 L432.22 105.53 L434.07 104.33 L435.83 102.99 L437.49 101.53 L438.78 100.22 L440.22 98.55 L441.54 96.77 L442.53 95.22 L443.60 93.29 L444.52 91.28 L445.29 89.21 L445.90 87.09 L446.36 84.93 L446.66 82.74 L446.79 80.54 L446.79 31.26 L446.62 28.69 L446.15 25.79 L445.40 22.94 L444.52 20.52 L443.26 17.86 L441.74 15.33 L439.99 12.97 L438.27 11.05 L436.40 9.28 L434.07 7.47 L431.59 5.90 L428.96 4.57 L426.56 3.63 L423.73 2.81 L420.84 2.27 L418.05 2.03 L404.37 24.81 L405.43 24.88 L406.54 25.05 L407.62 25.31 L408.68 25.67 L409.70 26.12 L410.68 26.65 L411.49 27.17 L412.37 27.85 L413.19 28.61 L413.95 29.43 L414.63 30.31 L415.15 31.12 L415.68 32.10 L416.13 33.12 L416.49 34.18 L416.75 35.26 L416.92 36.37 L417.00 37.64 L416.99 74.48 L416.81 76.22 L416.44 77.77 L415.88 79.27 L415.15 80.68 L414.35 81.87 L413.42 82.96 L412.25 84.05 L411.09 84.90 L409.84 85.61 L408.53 86.19 L407.16 86.61 L405.75 86.88 L404.00 87.00 L367.00 87.00 L351.54 112.73 L420.20 179.00 L463.80 179.00 L384.00 109.80 L417.17 109.80 L418.64 109.74ZM267.00 2.00 L267.00 179.00 L282.60 179.00 L296.80 155.36 L296.80 109.80 L324.17 109.80 L337.87 87.00 L296.80 87.00 L296.80 24.80 L375.25 24.80 L388.95 2.00ZM516.00 2.00 L516.00 66.50 L546.00 68.07 L546.00 2.00ZM516.00 80.79 L516.00 179.00 L546.00 179.00 L546.00 82.36ZM688.20 179.00 L713.50 179.00 L805.00 2.00 L776.00 2.00 L701.20 149.00 L673.88 97.11 L657.44 122.41ZM643.10 96.02 L659.78 70.33 L623.80 2.00 L592.00 2.00ZM851.00 71.23 L851.00 179.00 L881.00 179.00 L881.00 70.71ZM851.00 2.00 L851.00 57.03 L881.00 56.51 L881.00 2.00ZM966.96 13.00 L964.94 15.41 L963.27 17.81 L961.82 20.34 L960.59 22.99 L959.99 24.55 L959.46 26.13 L958.74 28.96 L958.26 31.84 L958.02 34.75 L958.01 145.83 L958.09 147.50 L958.26 149.16 L958.50 150.81 L958.83 152.45 L959.23 154.07 L959.72 155.67 L960.28 157.24 L960.92 158.78 L961.63 160.29 L962.62 162.12 L963.50 163.54 L964.69 165.25 L965.72 166.57 L967.09 168.14 L968.56 169.62 L970.11 171.02 L971.41 172.06 L973.11 173.27 L974.88 174.38 L976.71 175.37 L978.22 176.08 L980.15 176.87 L981.73 177.41 L983.74 177.98 L985.37 178.35 L987.42 178.69 L989.50 178.91 L991.58 179.00 L1040.87 179.00 L1030.27 155.20 L992.63 155.19 L991.96 155.09 L991.32 154.91 L990.70 154.64 L990.12 154.29 L989.60 153.86 L989.13 153.37 L988.74 152.82 L988.43 152.23 L988.11 151.24 L988.00 150.20 L988.00 60.25ZM1068.12 179.00 L1130.67 178.96 L1132.33 178.84 L1135.22 178.43 L1138.07 177.77 L1140.85 176.87 L1143.54 175.74 L1146.12 174.38 L1147.54 173.50 L1148.92 172.56 L1151.21 170.75 L1153.33 168.74 L1155.28 166.57 L1157.04 164.23 L1158.58 161.76 L1159.91 159.16 L1161.01 156.45 L1161.54 154.87 L1161.98 153.26 L1162.57 150.40 L1162.87 147.92 L1163.00 145.00 L1163.00 36.00 L1162.96 34.33 L1162.74 31.84 L1162.35 29.37 L1161.65 26.53 L1160.87 24.15 L1159.74 21.46 L1158.58 19.24 L1157.27 17.11 L1155.80 15.08 L1154.75 13.79 L1153.33 12.26 L1152.14 11.09 L1150.89 9.98 L1149.59 8.94 L1148.23 7.96 L1146.84 7.05 L1145.03 6.01 L1143.54 5.26 L1142.01 4.59 L1140.45 3.99 L1138.47 3.35 L1136.45 2.83 L1134.81 2.50 L1133.16 2.26 L1131.50 2.09 L1129.00 2.00 L992.00 2.00 L989.36 2.10 L999.91 25.80 L1129.06 25.80 L1130.16 25.94 L1131.19 26.31 L1132.17 26.93 L1132.94 27.72 L1133.41 28.44 L1133.73 29.17 L1133.94 30.01 L1134.00 30.80 L1134.00 150.20 L1133.95 150.87 L1133.82 151.53 L1133.60 152.17 L1133.29 152.77 L1132.54 153.74 L1131.57 154.49 L1130.97 154.80 L1130.39 155.00 L1129.18 155.20 L1057.52 155.20Z"/></svg><small>LUXURY CAR RENTAL</small></a>
   <div class="links"><a href="#fleet">Fleet</a><a href="#how">How it works</a><a href="#contact">Contact</a></div>
-  <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">FR</a></div>
+  <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="en" lang="en" data-lang="en" aria-current="true">EN</a><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">FR</a><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru">RU</a></div>
   <a class="btn wa" href="https://api.whatsapp.com/send?phone=33759709887">WhatsApp</a>
 </div></nav>
 
@@ -290,11 +293,15 @@ const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`
 const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y,m-1,d); };
 const add = (d,n) => { const x = new Date(d); x.setDate(x.getDate()+n); return x; };
 const today = new Date(); today.setHours(0,0,0,0);
-const FR = document.documentElement.lang === 'fr', LOC = FR ? 'fr-FR' : 'en-GB';
+const LANG = document.documentElement.lang, FR = LANG === 'fr', RU = LANG === 'ru', LOC = FR ? 'fr-FR' : RU ? 'ru-RU' : 'en-GB';
+const L = (en, fr, ru) => RU ? ru : FR ? fr : en;                       // pick the phrase for this page
+const dn = n => RU ? (n%10===1&&n%100!==11 ? 'день' : n%10>=2&&n%10<=4&&(n%100<12||n%100>14) ? 'дня' : 'дней') : FR ? (n>1?'jours':'jour') : (n>1?'days':'day');
+const TR_RU = {'Top speed':'Макс. скорость','Power':'Мощность','Seats':'Мест','Interior':'Салон','Ideal for':'Идеально для','Transfers':'Трансферов','0–100 km/h':'0–100 км/ч',
+  'White leather':'Белая кожа','Black leather':'Чёрная кожа','Black fabric':'Чёрная ткань','On request':'По запросу','Emerald Green':'Изумрудный','Obsidian':'Обсидиан','Cabriolet':'Кабриолет','Any':'Любой'};
 const TR = {'Top speed':'Vitesse max','Power':'Puissance','Seats':'Places','Interior':'Intérieur','Ideal for':'Idéal pour','Transfers':'Transferts',
   'White leather':'Cuir blanc','Black leather':'Cuir noir','Black fabric':'Tissu noir','On request':'Sur demande','Emerald Green':'Vert émeraude','Obsidian':'Obsidienne','Any':'Tous'};
-const t = s => FR && TR[s] || s;
-const num = v => FR ? String(v).replace(/(\d)\.(\d)/,'$1,$2').replace(/ hp$/,' ch') : v;   // 3.6 s → 3,6 s, 650 hp → 650 ch
+const t = s => FR && TR[s] || RU && TR_RU[s] || s;
+const num = v => FR ? String(v).replace(/(\d)\.(\d)/,'$1,$2').replace(/ hp$/,' ch') : RU ? String(v).replace(/(\d)\.(\d)/,'$1,$2').replace(/ hp$/,' л.с.').replace(/ km\/h$/,' км/ч').replace(/ s$/,' с') : v;   // 3.6 s → 3,6 s, 650 hp → 650 ch
 const fmt = d => d.toLocaleDateString(LOC,{day:'numeric',month:'short'});
 
 // Sample availability for the preview, relative to today so it never goes stale
@@ -329,13 +336,13 @@ const nextFree = (u,days) => {
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 function status(c){
-  if (!Object.keys(AV).length) return {cls:'ask', text:FR?'Sur demande':'Ask availability', now:false};
+  if (!Object.keys(AV).length) return {cls:'ask', text:L('Ask availability','Sur demande','По запросу'), now:false};
   const free = c.units.filter(u => AV[u.plate]?.status==='available');
   if (c.units.length>1) {
-    if (free.length) return {cls:'ok', text:FR?`${free.length} sur ${c.units.length} disponibles`:`${free.length} of ${c.units.length} available now`, now:true};
-  } else if (free.length) return {cls:'ok', text:FR?'Disponible':'Available now', now:true};
+    if (free.length) return {cls:'ok', text:L(`${free.length} of ${c.units.length} available now`,`${free.length} sur ${c.units.length} disponibles`,`Свободно ${free.length} из ${c.units.length}`), now:true};
+  } else if (free.length) return {cls:'ok', text:L('Available now','Disponible','Свободна'), now:true};
   const back = c.units.map(u => AV[u.plate]?.freeFrom).filter(Boolean).sort()[0];
-  return {cls:'wait', text: back ? (FR?`De retour le ${fmt(add(parse(back),1))}`:`Back on ${fmt(add(parse(back),1))}`) : (FR?'Sur demande':'Ask availability'), now:false};
+  return {cls:'wait', text: back ? L(`Back on ${fmt(add(parse(back),1))}`,`De retour le ${fmt(add(parse(back),1))}`,`Освободится ${fmt(add(parse(back),1))}`) : L('Ask availability','Sur demande','По запросу'), now:false};
 }
 
 // Wheels are layered like the real thing: brake disc (turns), caliper (stays), spokes (turn).
@@ -412,26 +419,26 @@ function card(c){
   return `<article class="card" id="c-${c.id}" style="--acc:${c.acc}" data-now="${st.now}">
     <div class="stage">
       <div class="name st" aria-hidden="true">${word}</div>
-      <div class="car" style="--w:${w}%;--ar:${c.px[0]/c.px[1]}"><img class="body" src="/img/${c.img}.webp" alt="${esc(c.brand+' '+c.model+' '+t(c.variant))}${FR?', vue de profil':', side view'}">${wheels(c)}</div>
+      <div class="car" style="--w:${w}%;--ar:${c.px[0]/c.px[1]}"><img class="body" src="/img/${c.img}.webp" alt="${esc(c.brand+' '+c.model+' '+t(c.variant))}${L(', side view',', vue de profil',', вид сбоку')}">${wheels(c)}</div>
       <span class="pill ${st.cls}">${esc(st.text)}</span>
-      ${c.btn ? `<button class="cst cst-${c.btn} ${c.side}" data-car="${c.id}" aria-pressed="false" aria-label="${FR?'Démarrer le moteur, '+esc(c.model):'Start the '+esc(c.model)+' engine'}${c.snd?(FR?' (avec son)':' (plays sound)'):''}"><span class="led"></span><span class="vh">${FR?'Démarrage moteur':'Engine start stop'}</span></button>` : ''}
-      ${c.inside?`<div class="inside"><img src="/img/${c.inside}.webp" alt="${FR?'Intérieur '+esc(c.brand+' '+c.model):esc(c.brand+' '+c.model)+' interior'}" loading="lazy"></div>
-      <span class="icap">${esc(c.trim ? (FR?'Intérieur '+t(c.trim).toLowerCase():c.trim+' interior') : t('Interior'))}</span>
-      <button class="inb" data-in="${c.id}" aria-pressed="false">${FR?'Intérieur':'Inside'}</button>`:''}
+      ${c.btn ? `<button class="cst cst-${c.btn} ${c.side}" data-car="${c.id}" aria-pressed="false" aria-label="${L('Start the '+esc(c.model)+' engine','Démarrer le moteur, '+esc(c.model),'Завести двигатель, '+esc(c.model))}${c.snd?L(' (plays sound)',' (avec son)',' (со звуком)'):''}"><span class="led"></span><span class="vh">${L('Engine start stop','Démarrage moteur','Запуск двигателя')}</span></button>` : ''}
+      ${c.inside?`<div class="inside"><img src="/img/${c.inside}.webp" alt="${L(esc(c.brand+' '+c.model)+' interior','Intérieur '+esc(c.brand+' '+c.model),'Салон '+esc(c.brand+' '+c.model))}" loading="lazy"></div>
+      <span class="icap">${esc(c.trim ? L(c.trim+' interior','Intérieur '+t(c.trim).toLowerCase(),'Салон: '+t(c.trim).toLowerCase()) : t('Interior'))}</span>
+      <button class="inb" data-in="${c.id}" aria-pressed="false">${L('Inside','Intérieur','Салон')}</button>`:''}
     </div>
     <div class="bar">
       <div class="who"><b>${esc(c.brand.toUpperCase())}</b><span>${esc(c.model)}</span><em>${'trim' in c ? '' : esc(t(c.variant))+' · '}${c.year}</em></div>
       <div class="specs">${c.specs.map(s=>`<div>${esc(t(s[0]))}<b>${s[0]==='Interior'&&c.trim?`<i class="sw" style="background:${/White/.test(c.trim)?'#efe8dc':'#1c1c1e'}"></i>`:''}${esc(num(t(s[1])))}</b></div>`).join('')}</div>
-      <div class="price">${c.price?(FR?'À partir de':'From')+'<b>'+c.price.toLocaleString(LOC)+' €<small style="font-size:13px;font-weight:500;color:var(--cmute)"> / '+(FR?'jour':'day')+'</small></b>':(FR?'Prix<b>Sur demande</b>':'Price<b>On request</b>')}</div>
-      <button class="plus" data-id="${c.id}" aria-expanded="false" aria-controls="p-${c.id}" aria-label="${FR?'Réserver':'Book'} ${esc(c.model)}"><em>${FR?'Dates et prix':'Dates &amp; price'}</em><span>+</span></button>
+      <div class="price">${c.price?L('From','À partir de','От')+'<b>'+c.price.toLocaleString(LOC)+' €<small style="font-size:13px;font-weight:500;color:var(--cmute)"> / '+L('day','jour','сутки')+'</small></b>':L('Price<b>On request</b>','Prix<b>Sur demande</b>','Цена<b>По запросу</b>')}</div>
+      <button class="plus" data-id="${c.id}" aria-expanded="false" aria-controls="p-${c.id}" aria-label="${L('Book','Réserver','Забронировать')} ${esc(c.model)}"><em>${L('Dates &amp; price','Dates et prix','Даты и цена')}</em><span>+</span></button>
     </div>
     <div class="panel" id="p-${c.id}"><div><div class="in2">
-      <div><h4>${FR?'Vos dates':'Your dates'}</h4>
-        <div class="ctl"><input type="date" id="d-${c.id}" aria-label="${FR?'Date de début':'Start date'}">
-          <div class="step"><button data-dd="-1" data-id="${c.id}" aria-label="${FR?'Moins de jours':'Fewer days'}">−</button><output id="n-${c.id}"></output><button data-dd="1" data-id="${c.id}" aria-label="${FR?'Plus de jours':'More days'}">+</button></div></div>
+      <div><h4>${L('Your dates','Vos dates','Ваши даты')}</h4>
+        <div class="ctl"><input type="date" id="d-${c.id}" aria-label="${L('Start date','Date de début','Дата начала')}">
+          <div class="step"><button data-dd="-1" data-id="${c.id}" aria-label="${L('Fewer days','Moins de jours','Меньше дней')}">−</button><output id="n-${c.id}"></output><button data-dd="1" data-id="${c.id}" aria-label="${L('More days','Plus de jours','Больше дней')}">+</button></div></div>
         ${trims.length?`<h4 style="margin-top:20px">${t('Interior')}</h4><div class="chips" id="t-${c.id}"></div>`:''}
       </div>
-      <div><h4>${FR?'Inclus':'Included'}</h4><p>${FR?'Livraison et reprise sur la Côte d’Azur : hôtel, villa ou aéroport. Caution, kilométrage et assurance sont confirmés lors de la réservation.':'Delivery and collection on the Riviera: hotel, villa or airport. Deposit, mileage and insurance terms are confirmed with your booking.'}</p></div>
+      <div><h4>${L('Included','Inclus','Включено')}</h4><p>${L('Delivery and collection on the Riviera: hotel, villa or airport. Deposit, mileage and insurance terms are confirmed with your booking.','Livraison et reprise sur la Côte d’Azur : hôtel, villa ou aéroport. Caution, kilométrage et assurance sont confirmés lors de la réservation.','Доставка и возврат по Лазурному Берегу: отель, вилла или аэропорт. Залог, пробег и страховка подтверждаются при бронировании.')}</p></div>
       <div class="total" id="tot-${c.id}"></div>
     </div></div></div>
   </article>`;
@@ -442,7 +449,7 @@ function fill(c){
   const start = state.start[c.id] ? parse(state.start[c.id]) : today;
   const dIn = document.getElementById('d-'+c.id);
   dIn.min = iso(today); dIn.value = iso(start);
-  document.getElementById('n-'+c.id).textContent = days + (FR?(days>1?' jours':' jour'):(days>1?' days':' day'));
+  document.getElementById('n-'+c.id).textContent = days + ' ' + dn(days);
   // which unit(s) can do it
   let units = c.units;
   const tEl = document.getElementById('t-'+c.id);
@@ -452,7 +459,7 @@ function fill(c){
     tEl.innerHTML = ['Any',...trims].map(t=>{
       const us = t==='Any'?c.units:c.units.filter(u=>u.trim===t);
       const ok = us.some(u=>unitFree(u,start,days)!==false);
-      return `<button data-trim="${esc(t)}" data-id="${c.id}" aria-pressed="${t===pick}" style="--dot:${ok?'var(--ok)':'var(--warn)'}"><i></i>${esc(FR&&TR[t]||t)}</button>`;
+      return `<button data-trim="${esc(t)}" data-id="${c.id}" aria-pressed="${t===pick}" style="--dot:${ok?'var(--ok)':'var(--warn)'}"><i></i>${esc(FR&&TR[t]||RU&&TR_RU[t]||t)}</button>`;
     }).join('');
     if (pick!=='Any') units = c.units.filter(u=>u.trim===pick);
   }
@@ -460,18 +467,20 @@ function fill(c){
   const ok = units.some(u=>unitFree(u,start,days));
   const end = add(start,days);
   let note = '', bad = false;
-  if (!known) note = FR?'Nous confirmons la disponibilité sur WhatsApp en quelques minutes.':'We confirm availability on WhatsApp within minutes.';
-  else if (ok) note = FR?`Libre du ${fmt(start)} au ${fmt(end)}.`:`Free from ${fmt(start)} to ${fmt(end)}.`;
+  if (!known) note = L('We confirm availability on WhatsApp within minutes.','Nous confirmons la disponibilité sur WhatsApp en quelques minutes.','Подтвердим наличие в WhatsApp за несколько минут.');
+  else if (ok) note = L(`Free from ${fmt(start)} to ${fmt(end)}.`,`Libre du ${fmt(start)} au ${fmt(end)}.`,`Свободна с ${fmt(start)} по ${fmt(end)}.`);
   else { bad = true; const n = units.map(u=>nextFree(u,days)).filter(Boolean).sort((a,b)=>a-b)[0];
-    note = n ? (FR?`Réservée à ces dates. Prochaine disponibilité : du ${fmt(n)} au ${fmt(add(n,days))}.`:`Booked on these dates. Next free: ${fmt(n)} to ${fmt(add(n,days))}.`) : (FR?'Réservée à ces dates. Demandez-nous d’autres options.':'Booked on these dates. Ask us for other options.'); }
+    note = n ? L(`Booked on these dates. Next free: ${fmt(n)} to ${fmt(add(n,days))}.`,`Réservée à ces dates. Prochaine disponibilité : du ${fmt(n)} au ${fmt(add(n,days))}.`,`На эти даты занята. Ближайшие свободные: с ${fmt(n)} по ${fmt(add(n,days))}.`) : L('Booked on these dates. Ask us for other options.','Réservée à ces dates. Demandez-nous d’autres options.','На эти даты занята. Напишите нам, предложим варианты.'); }
   const total = c.price ? (c.price*days).toLocaleString(LOC)+' €' : t('On request');
   const trim = tEl && state.trim[c.id] && state.trim[c.id]!=='Any' ? `, ${state.trim[c.id].toLowerCase()} interior` : '';
-  const msg = FR
+  const msg = RU
+    ? `Здравствуйте, DRIVIO! Хочу забронировать ${c.brand} ${c.model} ${c.year} ${c.trim ? '(салон: '+t(c.trim).toLowerCase()+')' : t(c.variant)} с ${fmt(start)} на ${days} ${dn(days)} (до ${fmt(end)}).`
+    : FR
     ? `Bonjour DRIVIO, je souhaite réserver la ${c.brand} ${c.model} ${c.year} ${c.trim ? '(intérieur '+t(c.trim).toLowerCase()+')' : t(c.variant)} à partir du ${fmt(start)} pour ${days} jour${days>1?'s':''} (jusqu’au ${fmt(end)}).`
     : `Hello DRIVIO, I would like to book the ${c.year} ${c.brand} ${c.model} ${c.trim ? '('+c.trim.toLowerCase()+' interior)' : c.variant} from ${fmt(start)} for ${days} day${days>1?'s':''} (until ${fmt(end)}).`;
   document.getElementById('tot-'+c.id).innerHTML =
-    `<h4>${FR?`Total pour ${days} jour${days>1?'s':''}`:`Total for ${days} day${days>1?'s':''}`}</h4><b>${esc(total)}</b><div class="note${bad?' bad':''}">${esc(note)}</div>
-     <a class="btn" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(msg)}">${FR?'Réserver sur WhatsApp':'Book on WhatsApp'}</a>`;
+    `<h4>${L('Total for','Total pour','Итого за')} ${days} ${dn(days)}</h4><b>${esc(total)}</b><div class="note${bad?' bad':''}">${esc(note)}</div>
+     <a class="btn" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(msg)}">${L('Book on WhatsApp','Réserver sur WhatsApp','Забронировать в WhatsApp')}</a>`;
 }
 
 const list = document.getElementById('list');
@@ -489,8 +498,8 @@ function render(){
     io.observe(el); });
   applyFilter();
   const freeNow = CARS.reduce((n,c)=>n+c.units.filter(u=>AV[u.plate]?.status==='available').length,0);
-  document.getElementById('sum').textContent = Object.keys(AV).length ? (FR?`${freeNow} voitures sur 9 disponibles aujourd’hui.`:`${freeNow} of 9 cars available today.`) : (FR?'Neuf voitures. Disponibilité sur demande.':'Nine cars. Ask us for availability.');
-  document.getElementById('heroTag').innerHTML = Object.keys(AV).length ? (FR?`<b>${freeNow} voitures disponibles aujourd’hui</b><b>Dès 350 € / jour</b>`:`<b>${freeNow} cars available today</b><b>From 350 € / day</b>`) : (FR?'<b>Dès 350 € / jour</b>':'<b>From 350 € / day</b>');
+  document.getElementById('sum').textContent = Object.keys(AV).length ? L(`${freeNow} of 9 cars available today.`,`${freeNow} voitures sur 9 disponibles aujourd’hui.`,`Свободно сегодня: ${freeNow} из 9.`) : L('Nine cars. Ask us for availability.','Neuf voitures. Disponibilité sur demande.','Девять машин. Наличие уточняйте.');
+  document.getElementById('heroTag').innerHTML = Object.keys(AV).length ? L(`<b>${freeNow} cars available today</b><b>From 350 € / day</b>`,`<b>${freeNow} voitures disponibles aujourd’hui</b><b>Dès 350 € / jour</b>`,`<b>Свободно сегодня: ${freeNow}</b><b>От 350 € / сутки</b>`) : L('<b>From 350 € / day</b>','<b>Dès 350 € / jour</b>','<b>От 350 € / сутки</b>');
   document.getElementById('demo').hidden = live || /driviorent\.com$/.test(location.hostname);
 }
 function applyFilter(){
@@ -534,13 +543,13 @@ async function inside(btn){
     sheet(st, el, 'pull', rear0);
     await drive(el, -.07, 650, easeInOut);                       // a short roll back
     await drive(el, .5 + W/(2*cw) + .1, 1100, easeIn);           // then away, accelerating
-    st.classList.add('open'); btn.textContent = FR?'Extérieur':'Outside';
+    st.classList.add('open'); btn.textContent = L('Outside','Extérieur','Снаружи');
   } else {
     const rear0 = W/2 - .5*cw + cw*.05;                          // where the rear ends up when parked
     sheet(st, el, 'back', rear0);
     st.classList.remove('open');
     await drive(el, 0, 1500, easeOutC);                          // reverses back in from the right and stops
-    btn.textContent = FR?'Intérieur':'Inside';
+    btn.textContent = L('Inside','Intérieur','Салон');
   }
   m.onstep = null; st.classList.remove('busy');
 }

@@ -3,9 +3,16 @@
 <url><loc>https://driviorent.com/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://driviorent.com/"/>
 <xhtml:link rel="alternate" hreflang="fr" href="https://driviorent.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://driviorent.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://driviorent.com/"/></url>
 <url><loc>https://driviorent.com/fr/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://driviorent.com/"/>
 <xhtml:link rel="alternate" hreflang="fr" href="https://driviorent.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://driviorent.com/ru/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://driviorent.com/"/></url>
+<url><loc>https://driviorent.com/ru/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://driviorent.com/"/>
+<xhtml:link rel="alternate" hreflang="fr" href="https://driviorent.com/fr/"/>
+<xhtml:link rel="alternate" hreflang="ru" href="https://driviorent.com/ru/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://driviorent.com/"/></url>
 </urlset>

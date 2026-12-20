@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>/* language: a saved choice wins; otherwise a French or Russian phone/browser opening the English page goes to /fr/ or /ru/ */
+(function(){try{var p=location.pathname,here=p.indexOf('/fr')===0?'fr':p.indexOf('/ru')===0?'ru':'en',saved=localStorage.getItem('lang'),
+bot=/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview/i.test(navigator.userAgent),
+dev=((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase(),
+want=saved||(here==='en'?(dev.indexOf('fr')===0?'fr':dev.indexOf('ru')===0?'ru':'en'):here);
+if(!bot&&want!==here)location.replace((want==='en'?'/':'/'+want+'/')+location.search+location.hash);}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DRIVIO · Аренда премиальных автомобилей на Лазурном Берегу</title>
+<meta name="description" content="Lamborghini Urus, Mercedes G 63, Porsche 911 и V-Class с доставкой в отель, на виллу или в аэропорт в Монако, Ницце, Каннах и Сен-Тропе. Бронирование в WhatsApp.">
+<link rel="canonical" href="https://driviorent.com/ru/">
+<link rel="alternate" hreflang="en" href="https://driviorent.com/">
+<link rel="alternate" hreflang="fr" href="https://driviorent.com/fr/">
+<link rel="alternate" hreflang="ru" href="https://driviorent.com/ru/">
+<link rel="alternate" hreflang="x-default" href="https://driviorent.com/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DRIVIO">
+<meta property="og:url" content="https://driviorent.com/ru/">
+<meta property="og:title" content="DRIVIO · Аренда премиальных автомобилей на Лазурном Берегу">
+<meta property="og:description" content="Urus, G 63, 911 и V-Class с доставкой в отель, на виллу или в аэропорт. Монако · Ницца · Канны · Сен-Тропе.">
+<meta property="og:image" content="https://driviorent.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Оранжевый Lamborghini Urus на фоне слова RIVIERA, логотип DRIVIO">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#eeeeec">
+<meta name="claude:search" content="Website for a luxury car rental on the French Riviera with a fleet of side-view car cards. Each card shows the model in large type behind the car, key specs, the daily price and whether the car is free now. Opening a card lets a visitor pick a start date and number of days, see the total and book on WhatsApp. Light, minimal showroom style similar to a supercar maker's model gallery.">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eeeeec,#141516);--ink:light-dark(#121314,#f2f2f0);--mute:light-dark(#76787b,#9a9da1);--card:#fff;--cink:#121314;--cmute:#8a8c90;--line:#e6e6e4;--ok:#1f9d55;--warn:#d98a00;--off:#b8bbbf;--wa:#25d366}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.big{font-family:Unbounded,Manrope,sans-serif;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;cursor:pointer;transition:transform .25s}
+.btn:hover{transform:translateY(-2px)}.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #ff7a00;outline-offset:3px}
+.btn.wa{background:var(--wa);color:#06331a}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);transition:background .4s,backdrop-filter .4s}nav.top{background:transparent;backdrop-filter:none}
+nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{font-family:Unbounded,sans-serif;font-weight:700;font-size:20px;letter-spacing:.14em;text-decoration:none}
+.logo .lg{display:block;height:17px;width:auto;color:var(--ink)}
+.logo small{display:block;font:500 9px/1 Manrope,sans-serif;letter-spacing:.28em;color:var(--mute);margin-top:7px}
+nav .links{display:flex;gap:6px;margin-left:auto}
+nav .links a{padding:10px 14px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:500}
+nav .links a:hover{background:color-mix(in srgb,var(--ink) 7%,transparent)}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+nav .lang{display:flex;gap:2px;font-size:13px;font-weight:600;letter-spacing:.04em}
+nav .lang a{padding:8px 10px;border-radius:999px;text-decoration:none;opacity:.5;transition:opacity .2s,background .2s}
+nav .lang a:hover{opacity:.85}
+nav .lang a[aria-current]{opacity:1;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+nav.top .lang a[aria-current]{background:rgba(248,248,220,.14)}
+nav .logo small{white-space:nowrap}
+@media(max-width:760px){nav .links{display:none}nav .lang{margin-left:auto}nav .wrap{gap:10px}nav .lang a{padding:8px 7px}}
+</style>
+<nav class="top" id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="DRIVIO, главная"><svg class="lg" viewBox="0 0 1165 181" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M115.95 178.92 L120.46 178.63 L124.94 178.12 L129.39 177.40 L134.35 176.35 L138.71 175.19 L142.99 173.83 L147.73 172.05 L151.84 170.27 L156.36 168.03 L160.26 165.84 L164.05 163.48 L167.71 160.93 L171.66 157.87 L175.03 154.97 L178.24 151.92 L181.66 148.31 L184.53 144.95 L187.54 141.01 L190.03 137.39 L192.32 133.65 L194.43 129.80 L196.33 125.87 L198.04 121.84 L199.70 117.23 L200.96 113.06 L202.01 108.83 L202.83 104.56 L203.50 99.71 L203.86 95.38 L204.00 90.50 L203.89 86.16 L203.54 81.65 L172.43 81.65 L172.78 84.95 L172.97 88.52 L172.98 92.09 L172.83 95.26 L172.49 98.81 L171.97 102.34 L171.26 105.84 L170.48 108.90 L169.56 111.92 L168.36 115.26 L166.98 118.52 L165.44 121.70 L163.74 124.78 L161.87 127.75 L160.09 130.31 L157.94 133.06 L155.66 135.68 L153.24 138.17 L150.99 140.26 L148.34 142.47 L145.58 144.52 L143.04 146.20 L140.09 147.93 L137.40 149.32 L134.30 150.72 L131.49 151.81 L128.27 152.86 L125.00 153.71 L122.06 154.31 L118.72 154.81 L115.37 155.10 L112.00 155.20 L31.00 155.20 L31.00 81.65 L2.00 81.65 L2.00 179.00 L112.00 179.00ZM200.04 64.81 L198.43 60.17 L197.42 57.64 L196.33 55.13 L195.17 52.66 L193.92 50.23 L192.60 47.83 L191.20 45.47 L188.50 41.33 L186.89 39.10 L185.22 36.91 L183.47 34.78 L181.66 32.69 L179.79 30.67 L177.85 28.69 L174.20 25.29 L172.09 23.49 L169.93 21.75 L167.71 20.07 L165.43 18.46 L163.11 16.91 L160.74 15.44 L156.36 12.97 L153.87 11.70 L151.34 10.50 L148.77 9.37 L146.16 8.33 L143.52 7.36 L140.86 6.47 L137.62 5.50 L134.35 4.65 L131.61 4.03 L128.28 3.40 L124.94 2.88 L121.58 2.48 L118.20 2.20 L114.82 2.04 L112.00 2.00 L2.00 2.00 L2.00 67.49 L31.00 67.49 L31.00 25.80 L112.75 25.80 L115.74 25.92 L118.72 26.19 L122.06 26.69 L125.00 27.29 L128.99 28.36 L132.55 29.58 L136.03 31.03 L139.43 32.71 L142.72 34.60 L145.89 36.70 L148.94 39.01 L151.84 41.51 L154.60 44.19 L157.20 47.05 L159.62 50.07 L161.87 53.25 L163.93 56.56 L165.80 60.00 L167.46 63.56 L169.01 67.49 L200.84 67.49ZM420.47 109.57 L422.65 109.22 L424.80 108.71 L426.91 108.05 L428.62 107.37 L430.62 106.43 L432.22 105.53 L434.07 104.33 L435.83 102.99 L437.49 101.53 L438.78 100.22 L440.22 98.55 L441.54 96.77 L442.53 95.22 L443.60 93.29 L444.52 91.28 L445.29 89.21 L445.90 87.09 L446.36 84.93 L446.66 82.74 L446.79 80.54 L446.79 31.26 L446.62 28.69 L446.15 25.79 L445.40 22.94 L444.52 20.52 L443.26 17.86 L441.74 15.33 L439.99 12.97 L438.27 11.05 L436.40 9.28 L434.07 7.47 L431.59 5.90 L428.96 4.57 L426.56 3.63 L423.73 2.81 L420.84 2.27 L418.05 2.03 L404.37 24.81 L405.43 24.88 L406.54 25.05 L407.62 25.31 L408.68 25.67 L409.70 26.12 L410.68 26.65 L411.49 27.17 L412.37 27.85 L413.19 28.61 L413.95 29.43 L414.63 30.31 L415.15 31.12 L415.68 32.10 L416.13 33.12 L416.49 34.18 L416.75 35.26 L416.92 36.37 L417.00 37.64 L416.99 74.48 L416.81 76.22 L416.44 77.77 L415.88 79.27 L415.15 80.68 L414.35 81.87 L413.42 82.96 L412.25 84.05 L411.09 84.90 L409.84 85.61 L408.53 86.19 L407.16 86.61 L405.75 86.88 L404.00 87.00 L367.00 87.00 L351.54 112.73 L420.20 179.00 L463.80 179.00 L384.00 109.80 L417.17 109.80 L418.64 109.74ZM267.00 2.00 L267.00 179.00 L282.60 179.00 L296.80 155.36 L296.80 109.80 L324.17 109.80 L337.87 87.00 L296.80 87.00 L296.80 24.80 L375.25 24.80 L388.95 2.00ZM516.00 2.00 L516.00 66.50 L546.00 68.07 L546.00 2.00ZM516.00 80.79 L516.00 179.00 L546.00 179.00 L546.00 82.36ZM688.20 179.00 L713.50 179.00 L805.00 2.00 L776.00 2.00 L701.20 149.00 L673.88 97.11 L657.44 122.41ZM643.10 96.02 L659.78 70.33 L623.80 2.00 L592.00 2.00ZM851.00 71.23 L851.00 179.00 L881.00 179.00 L881.00 70.71ZM851.00 2.00 L851.00 57.03 L881.00 56.51 L881.00 2.00ZM966.96 13.00 L964.94 15.41 L963.27 17.81 L961.82 20.34 L960.59 22.99 L959.99 24.55 L959.46 26.13 L958.74 28.96 L958.26 31.84 L958.02 34.75 L958.01 145.83 L958.09 147.50 L958.26 149.16 L958.50 150.81 L958.83 152.45 L959.23 154.07 L959.72 155.67 L960.28 157.24 L960.92 158.78 L961.63 160.29 L962.62 162.12 L963.50 163.54 L964.69 165.25 L965.72 166.57 L967.09 168.14 L968.56 169.62 L970.11 171.02 L971.41 172.06 L973.11 173.27 L974.88 174.38 L976.71 175.37 L978.22 176.08 L980.15 176.87 L981.73 177.41 L983.74 177.98 L985.37 178.35 L987.42 178.69 L989.50 178.91 L991.58 179.00 L1040.87 179.00 L1030.27 155.20 L992.63 155.19 L991.96 155.09 L991.32 154.91 L990.70 154.64 L990.12 154.29 L989.60 153.86 L989.13 153.37 L988.74 152.82 L988.43 152.23 L988.11 151.24 L988.00 150.20 L988.00 60.25ZM1068.12 179.00 L1130.67 178.96 L1132.33 178.84 L1135.22 178.43 L1138.07 177.77 L1140.85 176.87 L1143.54 175.74 L1146.12 174.38 L1147.54 173.50 L1148.92 172.56 L1151.21 170.75 L1153.33 168.74 L1155.28 166.57 L1157.04 164.23 L1158.58 161.76 L1159.91 159.16 L1161.01 156.45 L1161.54 154.87 L1161.98 153.26 L1162.57 150.40 L1162.87 147.92 L1163.00 145.00 L1163.00 36.00 L1162.96 34.33 L1162.74 31.84 L1162.35 29.37 L1161.65 26.53 L1160.87 24.15 L1159.74 21.46 L1158.58 19.24 L1157.27 17.11 L1155.80 15.08 L1154.75 13.79 L1153.33 12.26 L1152.14 11.09 L1150.89 9.98 L1149.59 8.94 L1148.23 7.96 L1146.84 7.05 L1145.03 6.01 L1143.54 5.26 L1142.01 4.59 L1140.45 3.99 L1138.47 3.35 L1136.45 2.83 L1134.81 2.50 L1133.16 2.26 L1131.50 2.09 L1129.00 2.00 L992.00 2.00 L989.36 2.10 L999.91 25.80 L1129.06 25.80 L1130.16 25.94 L1131.19 26.31 L1132.17 26.93 L1132.94 27.72 L1133.41 28.44 L1133.73 29.17 L1133.94 30.01 L1134.00 30.80 L1134.00 150.20 L1133.95 150.87 L1133.82 151.53 L1133.60 152.17 L1133.29 152.77 L1132.54 153.74 L1131.57 154.49 L1130.97 154.80 L1130.39 155.00 L1129.18 155.20 L1057.52 155.20Z"/></svg><small>АРЕНДА ЛЮКС-АВТО</small></a>
+  <div class="links"><a href="#fleet">Автопарк</a><a href="#how">Как это работает</a><a href="#contact">Контакты</a></div>
+  <div class="lang" role="group" aria-label="Язык"><a href="/" hreflang="en" lang="en" data-lang="en">EN</a><a href="/fr/" hreflang="fr" lang="fr" data-lang="fr">FR</a><a href="/ru/" hreflang="ru" lang="ru" data-lang="ru" aria-current="true">RU</a></div>
+  <a class="btn wa" href="https://api.whatsapp.com/send?phone=33759709887">WhatsApp</a>
+</div></nav>
+
+<style>
+@property --g{syntax:'<percentage>';inherits:true;initial-value:0%}
+.st i{font-style:normal;display:inline-block;--g:0%;-webkit-mask:linear-gradient(var(--a1),#000 calc(var(--y1) - var(--g)/2),transparent 0 calc(var(--y1) + var(--g)/2),#000 0),linear-gradient(var(--a2),#000 calc(var(--x2) - var(--g)/2),transparent 0 calc(var(--x2) + var(--g)/2),#000 0);-webkit-mask-composite:source-in;mask:linear-gradient(var(--a1),#000 calc(var(--y1) - var(--g)/2),transparent 0 calc(var(--y1) + var(--g)/2),#000 0),linear-gradient(var(--a2),#000 calc(var(--x2) - var(--g)/2),transparent 0 calc(var(--x2) + var(--g)/2),#000 0);mask-composite:intersect;transition:--g 1.1s cubic-bezier(.2,.7,.1,1) .35s,opacity .7s,transform .9s cubic-bezier(.2,.7,.1,1)}
+.st.cut i{--g:var(--gw,9%)}
+.hero{position:relative;margin-top:-72px}
+.shot{position:relative;height:clamp(600px,100vh,980px);overflow:hidden}
+.zoom{position:absolute;inset:0;will-change:transform;transform-origin:50% 60%;background:#0b0f16}
+.zoom video{width:100%;height:100%;object-fit:cover;display:block;animation:rise 1.6s cubic-bezier(.2,.7,.1,1) both}
+.shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(0,12,28,.25),rgba(0,12,28,.62) 75%),linear-gradient(rgba(0,10,24,.55),rgba(0,10,24,0) 22%,rgba(0,10,24,0) 70%,rgba(0,10,24,.6))}
+.hero{--ink:#f8f8dc;--mute:rgba(248,248,220,.72);color:var(--ink)}
+.hero .places span,.hero .tag b{background:rgba(248,248,220,.14);backdrop-filter:blur(10px)}
+nav.top{color:#f8f8dc}nav.top .logo .lg{color:#f8f8dc}nav.top .logo small{color:rgba(248,248,220,.7)}
+nav.top .links a:hover{background:rgba(248,248,220,.12)}
+.zoom img{width:100%;height:100%;object-fit:cover;object-position:50% 88%;display:block;animation:rise 1.6s cubic-bezier(.2,.7,.1,1) both}
+@keyframes rise{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+.hc{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;padding:72px 16px 60px;will-change:transform,opacity}
+.htitle{margin:0;font-family:Unbounded,sans-serif;font-weight:300;font-size:clamp(38px,8vw,128px);line-height:.98;letter-spacing:.01em;color:var(--ink)}
+.ign{position:relative;width:clamp(150px,17vw,200px);aspect-ratio:1;margin-bottom:clamp(56px,8vh,76px)}
+.tach{position:absolute;left:50%;top:50%;width:208%;height:208%;translate:-50% -50%;transform:scale(.48) rotate(-70deg);opacity:0;transition:transform 1s cubic-bezier(.2,.9,.2,1),opacity .45s;pointer-events:none;overflow:visible}
+.ign.on .tach{transform:none;opacity:1}
+.tach .tk{stroke:var(--ink);stroke-width:1.4}.tach .tk.mj{stroke-width:2.6}.tach .tk.red{stroke:#d8141c}
+.tach .nm{font:500 15px Unbounded,sans-serif;fill:var(--ink)}.tach .nm.red{fill:#d8141c}
+.tach .trk{fill:none;stroke:color-mix(in srgb,var(--ink) 9%,transparent);stroke-width:5}
+.tach .val{fill:none;stroke:url(#tg);stroke-width:5;stroke-linecap:round}
+.tach .ndl{stroke:#d8141c;stroke-width:3.5;stroke-linecap:round;filter:drop-shadow(0 0 6px rgba(216,20,28,.55))}
+.tach .rd{font:300 26px Unbounded,sans-serif;fill:var(--ink)}.tach .ru{font:600 9px Manrope,sans-serif;letter-spacing:.24em;fill:var(--mute)}
+.ss{position:absolute;inset:0;border:0;padding:0;border-radius:50%;cursor:pointer;z-index:2;background:url(/img/start-button.webp) center/100% 100% no-repeat;box-shadow:0 22px 40px -14px rgba(0,0,0,.45),0 4px 10px rgba(0,0,0,.18);transition:transform .08s,filter .3s,box-shadow .4s}
+.ss:active{transform:scale(.975);filter:brightness(.9)}
+.ss .led{position:absolute;left:50.2%;top:27.4%;width:4.4%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:#7a0b0e;box-shadow:inset 0 1px 1px rgba(0,0,0,.5);transition:background .25s,box-shadow .25s}
+.ss[aria-pressed=true] .led{background:#fff;box-shadow:0 0 6px #fff,0 0 14px #ff6a5c}
+.ss[aria-pressed=true]{box-shadow:0 22px 40px -14px rgba(0,0,0,.45),0 0 46px rgba(224,18,26,.4)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.hint{margin:16px 0 0;color:var(--mute);font-size:14px}
+.shot.rev .hc{animation:shake .09s linear infinite}
+@keyframes shake{0%{transform:translate(0,0)}25%{transform:translate(.8px,-.6px)}50%{transform:translate(-.7px,.5px)}75%{transform:translate(.5px,.7px)}100%{transform:translate(0,0)}}
+.htitle i{opacity:0;transform:translateY(50%)}.htitle.cut i{opacity:1;transform:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.places{display:flex;flex-wrap:wrap;gap:8px}
+.places span,.shot .tag b{background:color-mix(in srgb,var(--ink) 6%,transparent);color:var(--ink);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:600;backdrop-filter:blur(8px)}
+.shot .bot{position:absolute;left:0;right:0;bottom:24px}
+.shot .bot .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.shot .tag{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:600px){.shot{height:100svh;min-height:620px}.zoom img{object-position:50% 84%}.places{display:none}}
+</style>
+<header class="hero" id="top">
+  <div class="shot">
+    <div class="zoom" id="zoom"><video id="hv" muted loop playsinline preload="auto" aria-hidden="true"></video><i class="shade"></i></div>
+    <div class="hc" id="hc">
+      <h1 class="htitle st" id="htitle">РИВЬЕРА ЗА РУЛЁМ</h1>
+      <p class="hint" id="hint">Премиальные автомобили с доставкой в отель, на виллу или в аэропорт.</p>
+    </div>
+    <div class="bot"><div class="wrap"><div class="tag" id="heroTag"></div><div class="places"><span>Монако</span><span>Ницца</span><span>Канны</span><span>Сен-Тропе</span></div></div></div>
+  </div>
+</header>
+
+<style>
+.fleet{padding:90px 0 40px}
+.head{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;align-items:end;margin-bottom:26px}
+.head h2{font-size:clamp(30px,4vw,48px);line-height:1.05;font-weight:500;margin:0}
+.head p{margin:6px 0 0;color:var(--mute)}
+.seg{display:flex;padding:4px;border-radius:999px;background:color-mix(in srgb,var(--ink) 7%,transparent)}
+.seg button{border:0;background:none;min-height:42px;padding:0 18px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--cink);box-shadow:0 2px 10px rgba(0,0,0,.07)}
+.demo{font-size:13px;color:var(--mute);margin:0 0 18px}
+.list{display:grid;gap:28px}
+.card{background:var(--card);color:var(--cink);border-radius:30px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(0,0,0,.35);opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.1,1)}
+.card.in{opacity:1;transform:none}
+.stage{position:relative;height:clamp(230px,36vw,420px);overflow:hidden;container-type:size}
+.name{position:absolute;left:0;right:0;top:3%;text-align:center;font-family:Unbounded,sans-serif;font-weight:300;font-size:clamp(54px,12.5vw,168px);line-height:.9;letter-spacing:.02em;white-space:nowrap;color:var(--acc)}
+.name i{opacity:0;transform:translateY(60%)}
+.card.in .name i{opacity:1;transform:none;--g:var(--gw,9%)}
+.car{position:absolute;left:50%;bottom:6%;width:min(var(--w),880px,calc(70cqh * var(--ar)));aspect-ratio:var(--ar);transform:translateX(-50%);opacity:0;transition:opacity .5s .1s;will-change:transform}
+.car>.body{display:block;width:100%;height:100%}
+.card.in .car{opacity:1}
+.car>.wh{position:absolute;width:auto;height:auto;aspect-ratio:1;pointer-events:none}.car>.rot,.car>.ghost{will-change:transform,opacity}.car>.ghost{opacity:0}
+.inside{position:absolute;inset:0;z-index:3;overflow:hidden;pointer-events:none;visibility:hidden;background:#f4f4f2}
+.inside img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;display:block}
+.stage.open .inside,.stage.busy .inside{visibility:visible}
+.stage .car{z-index:5}
+.cst{position:absolute;z-index:6;top:calc(52% - 52px);width:104px;aspect-ratio:1;border:0;padding:0;cursor:pointer;background:var(--btn) center/100% 100% no-repeat;filter:drop-shadow(0 12px 14px rgba(0,0,0,.28)) drop-shadow(0 2px 3px rgba(0,0,0,.2));transition:transform .08s,filter .3s,opacity .4s}
+.cst.front{right:3.2%}.cst.back{left:3.2%}
+.cst{will-change:transform;transform:translateZ(0);backface-visibility:hidden}
+.cst:active{transform:translateZ(0) scale(.95)}
+.cst .led{position:absolute;left:var(--ledx,50%);top:var(--ledy,27%);width:3.4%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--ledoff,#5a0b0e);transition:background .25s,box-shadow .25s}
+.cst[aria-pressed=true] .led{background:#fff6e0;box-shadow:0 0 4px #fff,0 0 10px #ffb347}
+.cst[aria-pressed=true]{filter:drop-shadow(0 12px 14px rgba(0,0,0,.28)) drop-shadow(0 0 14px var(--glow,rgba(224,18,26,.55)))}
+.stage.open .cst,.stage.busy .cst{opacity:0;pointer-events:none}
+@keyframes idle{0%,100%{transform:translate(0,0)}25%{transform:translate(.4px,-.5px)}50%{transform:translate(-.3px,.3px)}75%{transform:translate(.3px,.4px)}}
+.cst-urus{--btn:image-set(url(/img/btn-lambo-128.webp) 1x,url(/img/btn-lambo-256.webp) 2x,url(/img/btn-lambo.webp) 3x);--glow:rgba(224,18,26,.6)}.cst-urus .led{display:none}
+.cst-amg,.cst-mb{--btn:image-set(url(/img/btn-amg-128.webp) 1x,url(/img/btn-amg-256.webp) 2x,url(/img/btn-amg.webp) 3x);--ledx:49.5%;--ledy:29.8%;--ledoff:#3b2a12;--glow:rgba(255,190,120,.55)}
+.cst-porsche{--btn:image-set(url(/img/btn-porsche-128.webp) 1x,url(/img/btn-porsche-256.webp) 2x,url(/img/btn-porsche.webp) 3x);--ledx:48.8%;--ledy:28.1%;--ledoff:#3b2a12;--glow:rgba(255,190,120,.55)}
+@media(max-width:1100px){.cst{top:calc(52% - 42px);width:84px}}
+@supports not (background-image:image-set(url(a.png) 1x)){.cst-urus{--btn:url(/img/btn-lambo-256.webp)}.cst-amg,.cst-mb{--btn:url(/img/btn-amg-256.webp)}.cst-porsche{--btn:url(/img/btn-porsche-256.webp)}}
+@media(max-width:760px){.cst{top:62px;width:56px}.cst.front{right:14px}.cst.back{left:14px}}
+.inside{box-shadow:0 0 40px rgba(0,0,0,.12)}
+.inb{position:absolute;z-index:7;top:14px;right:16px;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:0;border-radius:999px;background:#121314;color:#fff;font-size:13px;font-weight:600;cursor:pointer;transition:background .3s,transform .3s}
+.inb:hover{transform:translateY(-1px)}.inb::before{content:"";width:14px;height:14px;border-radius:50%;border:1.5px solid currentColor;box-sizing:border-box}
+.stage.open .inb{background:#fff;color:#121314}
+.icap{position:absolute;z-index:6;left:20px;bottom:18px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.9);color:#121314;font-size:13px;font-weight:600;opacity:0;transform:translateY(8px);transition:opacity .4s .5s,transform .5s .5s}
+.stage.open .icap{opacity:1;transform:none}
+.pill{position:absolute;top:18px;left:20px;z-index:2;display:flex;align-items:center;gap:8px;background:#f4f4f2;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:600}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dot)}
+.pill.ok{--dot:var(--ok)}.pill.ok::before{animation:pulse 2s infinite}.pill.wait{--dot:var(--warn)}.pill.ask{--dot:var(--off)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,157,85,.5)}80%,100%{box-shadow:0 0 0 9px rgba(31,157,85,0)}}
+.bar{display:grid;grid-template-columns:1.3fr 1.6fr 1fr auto;border-top:1px solid var(--line)}
+.bar>*{padding:22px 26px;border-right:1px solid var(--line)}.bar>:last-child{border-right:0}
+.who b{display:block;font-family:Unbounded,sans-serif;font-weight:500;font-size:14px;letter-spacing:.06em}
+.who span{font-size:14px}.who em{font-style:normal;color:var(--cmute);font-size:12px;margin-left:6px}
+.specs{display:flex;gap:26px}
+.specs div{font-size:12px;color:var(--cmute)}.sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}.specs b{display:block;font-size:17px;color:var(--cink);font-weight:700}
+.price{font-size:12px;color:var(--cmute)}.price b{display:block;font-size:20px;color:var(--cink)}
+.plus{display:flex;align-items:center;justify-content:center;width:96px;border:0;background:none;cursor:pointer;font-size:30px;font-weight:300}
+.plus span{display:inline-block;transition:transform .4s}.plus em{display:none}.card.open .plus span{transform:rotate(45deg)}
+.plus:hover{background:#f6f6f4}
+@media(max-width:760px){.name{top:54px}.stage{height:270px}.car{width:min(96%,calc(var(--w) * 1.2),calc(66cqh * var(--ar)))}.plus em{display:inline;font-style:normal;font-size:15px;font-weight:600;margin-right:10px}.bar{grid-template-columns:1fr auto}.bar .specs{grid-column:1/-1;grid-row:2;justify-content:space-between;border-right:0;border-top:1px solid var(--line)}.bar .who{border-right:0}.bar .price{grid-row:1;grid-column:2;text-align:right;border-right:0}.plus{grid-column:1/-1;width:auto;height:56px;border-top:1px solid var(--line)!important}.bar>*{padding:16px 18px}.specs{gap:12px}}
+</style>
+<section class="fleet" id="fleet"><div class="wrap">
+  <div class="head">
+    <div><h2 class="big">Автопарк</h2><p id="sum">Девять машин. Наличие уточняйте.</p></div>
+    <div class="seg" role="group" aria-label="Фильтр"><button id="fAll" aria-pressed="true">Все</button><button id="fNow" aria-pressed="false">Свободные</button></div>
+  </div>
+  <p class="demo" id="demo">Наличие ниже показано для примера. На driviorent.com оно приходит напрямую из нашей системы бронирования.</p>
+  <div class="list" id="list"></div>
+</div></section>
+
+<style>
+.panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.2,.7,.1,1);background:#f7f7f5}
+.card.open .panel{grid-template-rows:1fr}
+.panel>div{overflow:hidden}
+.in2{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:28px;padding:28px 26px;border-top:1px solid var(--line)}
+.panel h4{margin:0 0 10px;font-size:12px;color:var(--cmute);font-weight:600}
+.panel p{margin:0;font-size:15px}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.ctl input[type=date]{font:inherit;font-size:16px;min-height:46px;padding:0 12px;border:1px solid #dcdcda;border-radius:12px;background:#fff;color:#121314}
+.step{display:flex;align-items:center;border:1px solid #dcdcda;border-radius:12px;background:#fff}
+.step button{width:44px;height:44px;border:0;background:none;font-size:20px;cursor:pointer;color:#121314}
+.step output{min-width:74px;text-align:center;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #dcdcda;background:#fff;cursor:pointer;font-size:13px;font-weight:600;color:#121314;display:flex;gap:8px;align-items:center}
+.chips button i{width:7px;height:7px;border-radius:50%;background:var(--dot,var(--ok))}
+.chips button[aria-pressed=true]{background:#121314;color:#fff;border-color:#121314}
+.total b{font-size:30px;font-family:Unbounded,sans-serif;font-weight:500;display:block;line-height:1.1}
+.note{font-size:13px;margin-top:8px;color:var(--cmute)}.note.bad{color:#b4561b}
+.total .btn{margin-top:16px;background:var(--wa);color:#06331a}
+@media(max-width:860px){.in2{grid-template-columns:1fr;gap:22px;padding:22px 18px}}
+</style>
+
+<style>
+.how{padding:70px 0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
+.steps div{background:color-mix(in srgb,var(--ink) 5%,transparent);border-radius:24px;padding:26px}
+.steps b{font-family:Unbounded,sans-serif;font-weight:500;font-size:19px;display:block;margin-bottom:8px}
+.steps p{margin:0;color:var(--mute)}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="how" id="how"><div class="wrap">
+  <h2 class="big" style="font-size:clamp(30px,4vw,48px);font-weight:500;margin:0;line-height:1.05">Бронь за пару минут</h2>
+  <div class="steps">
+    <div><b>Выберите</b><p>Выберите машину, дату начала и число дней. Цена видна сразу.</p></div>
+    <div><b>Подтвердите</b><p>Отправьте заявку в WhatsApp. Мы сразу подтвердим машину и время доставки.</p></div>
+    <div><b>Поезжайте</b><p>Машину привезут в отель, на виллу или в аэропорт, чистую и готовую к поездке.</p></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:#111214;color:#f8f8dc;padding:70px 0 34px;margin-top:30px}
+footer h2{font-size:clamp(32px,5vw,64px);line-height:1.02;font-weight:500;margin:0 0 26px;max-width:14ch}
+footer .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+footer .ghost{background:none;border:1px solid rgba(248,248,220,.3);color:#f8f8dc}
+footer .flogo{display:block;width:min(560px,80%);height:auto;color:#f8f8dc;margin:0 0 34px}
+footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:60px;padding-top:22px;border-top:1px solid rgba(248,248,220,.15);color:rgba(248,248,220,.55);font-size:13px}
+footer .base a{text-decoration:none;margin-left:16px}
+</style>
+<footer id="contact"><div class="wrap">
+  <svg class="flogo" viewBox="0 0 1165 181" role="img" aria-label="DRIVIO"><path fill="currentColor" fill-rule="evenodd" d="M115.95 178.92 L120.46 178.63 L124.94 178.12 L129.39 177.40 L134.35 176.35 L138.71 175.19 L142.99 173.83 L147.73 172.05 L151.84 170.27 L156.36 168.03 L160.26 165.84 L164.05 163.48 L167.71 160.93 L171.66 157.87 L175.03 154.97 L178.24 151.92 L181.66 148.31 L184.53 144.95 L187.54 141.01 L190.03 137.39 L192.32 133.65 L194.43 129.80 L196.33 125.87 L198.04 121.84 L199.70 117.23 L200.96 113.06 L202.01 108.83 L202.83 104.56 L203.50 99.71 L203.86 95.38 L204.00 90.50 L203.89 86.16 L203.54 81.65 L172.43 81.65 L172.78 84.95 L172.97 88.52 L172.98 92.09 L172.83 95.26 L172.49 98.81 L171.97 102.34 L171.26 105.84 L170.48 108.90 L169.56 111.92 L168.36 115.26 L166.98 118.52 L165.44 121.70 L163.74 124.78 L161.87 127.75 L160.09 130.31 L157.94 133.06 L155.66 135.68 L153.24 138.17 L150.99 140.26 L148.34 142.47 L145.58 144.52 L143.04 146.20 L140.09 147.93 L137.40 149.32 L134.30 150.72 L131.49 151.81 L128.27 152.86 L125.00 153.71 L122.06 154.31 L118.72 154.81 L115.37 155.10 L112.00 155.20 L31.00 155.20 L31.00 81.65 L2.00 81.65 L2.00 179.00 L112.00 179.00ZM200.04 64.81 L198.43 60.17 L197.42 57.64 L196.33 55.13 L195.17 52.66 L193.92 50.23 L192.60 47.83 L191.20 45.47 L188.50 41.33 L186.89 39.10 L185.22 36.91 L183.47 34.78 L181.66 32.69 L179.79 30.67 L177.85 28.69 L174.20 25.29 L172.09 23.49 L169.93 21.75 L167.71 20.07 L165.43 18.46 L163.11 16.91 L160.74 15.44 L156.36 12.97 L153.87 11.70 L151.34 10.50 L148.77 9.37 L146.16 8.33 L143.52 7.36 L140.86 6.47 L137.62 5.50 L134.35 4.65 L131.61 4.03 L128.28 3.40 L124.94 2.88 L121.58 2.48 L118.20 2.20 L114.82 2.04 L112.00 2.00 L2.00 2.00 L2.00 67.49 L31.00 67.49 L31.00 25.80 L112.75 25.80 L115.74 25.92 L118.72 26.19 L122.06 26.69 L125.00 27.29 L128.99 28.36 L132.55 29.58 L136.03 31.03 L139.43 32.71 L142.72 34.60 L145.89 36.70 L148.94 39.01 L151.84 41.51 L154.60 44.19 L157.20 47.05 L159.62 50.07 L161.87 53.25 L163.93 56.56 L165.80 60.00 L167.46 63.56 L169.01 67.49 L200.84 67.49ZM420.47 109.57 L422.65 109.22 L424.80 108.71 L426.91 108.05 L428.62 107.37 L430.62 106.43 L432.22 105.53 L434.07 104.33 L435.83 102.99 L437.49 101.53 L438.78 100.22 L440.22 98.55 L441.54 96.77 L442.53 95.22 L443.60 93.29 L444.52 91.28 L445.29 89.21 L445.90 87.09 L446.36 84.93 L446.66 82.74 L446.79 80.54 L446.79 31.26 L446.62 28.69 L446.15 25.79 L445.40 22.94 L444.52 20.52 L443.26 17.86 L441.74 15.33 L439.99 12.97 L438.27 11.05 L436.40 9.28 L434.07 7.47 L431.59 5.90 L428.96 4.57 L426.56 3.63 L423.73 2.81 L420.84 2.27 L418.05 2.03 L404.37 24.81 L405.43 24.88 L406.54 25.05 L407.62 25.31 L408.68 25.67 L409.70 26.12 L410.68 26.65 L411.49 27.17 L412.37 27.85 L413.19 28.61 L413.95 29.43 L414.63 30.31 L415.15 31.12 L415.68 32.10 L416.13 33.12 L416.49 34.18 L416.75 35.26 L416.92 36.37 L417.00 37.64 L416.99 74.48 L416.81 76.22 L416.44 77.77 L415.88 79.27 L415.15 80.68 L414.35 81.87 L413.42 82.96 L412.25 84.05 L411.09 84.90 L409.84 85.61 L408.53 86.19 L407.16 86.61 L405.75 86.88 L404.00 87.00 L367.00 87.00 L351.54 112.73 L420.20 179.00 L463.80 179.00 L384.00 109.80 L417.17 109.80 L418.64 109.74ZM267.00 2.00 L267.00 179.00 L282.60 179.00 L296.80 155.36 L296.80 109.80 L324.17 109.80 L337.87 87.00 L296.80 87.00 L296.80 24.80 L375.25 24.80 L388.95 2.00ZM516.00 2.00 L516.00 66.50 L546.00 68.07 L546.00 2.00ZM516.00 80.79 L516.00 179.00 L546.00 179.00 L546.00 82.36ZM688.20 179.00 L713.50 179.00 L805.00 2.00 L776.00 2.00 L701.20 149.00 L673.88 97.11 L657.44 122.41ZM643.10 96.02 L659.78 70.33 L623.80 2.00 L592.00 2.00ZM851.00 71.23 L851.00 179.00 L881.00 179.00 L881.00 70.71ZM851.00 2.00 L851.00 57.03 L881.00 56.51 L881.00 2.00ZM966.96 13.00 L964.94 15.41 L963.27 17.81 L961.82 20.34 L960.59 22.99 L959.99 24.55 L959.46 26.13 L958.74 28.96 L958.26 31.84 L958.02 34.75 L958.01 145.83 L958.09 147.50 L958.26 149.16 L958.50 150.81 L958.83 152.45 L959.23 154.07 L959.72 155.67 L960.28 157.24 L960.92 158.78 L961.63 160.29 L962.62 162.12 L963.50 163.54 L964.69 165.25 L965.72 166.57 L967.09 168.14 L968.56 169.62 L970.11 171.02 L971.41 172.06 L973.11 173.27 L974.88 174.38 L976.71 175.37 L978.22 176.08 L980.15 176.87 L981.73 177.41 L983.74 177.98 L985.37 178.35 L987.42 178.69 L989.50 178.91 L991.58 179.00 L1040.87 179.00 L1030.27 155.20 L992.63 155.19 L991.96 155.09 L991.32 154.91 L990.70 154.64 L990.12 154.29 L989.60 153.86 L989.13 153.37 L988.74 152.82 L988.43 152.23 L988.11 151.24 L988.00 150.20 L988.00 60.25ZM1068.12 179.00 L1130.67 178.96 L1132.33 178.84 L1135.22 178.43 L1138.07 177.77 L1140.85 176.87 L1143.54 175.74 L1146.12 174.38 L1147.54 173.50 L1148.92 172.56 L1151.21 170.75 L1153.33 168.74 L1155.28 166.57 L1157.04 164.23 L1158.58 161.76 L1159.91 159.16 L1161.01 156.45 L1161.54 154.87 L1161.98 153.26 L1162.57 150.40 L1162.87 147.92 L1163.00 145.00 L1163.00 36.00 L1162.96 34.33 L1162.74 31.84 L1162.35 29.37 L1161.65 26.53 L1160.87 24.15 L1159.74 21.46 L1158.58 19.24 L1157.27 17.11 L1155.80 15.08 L1154.75 13.79 L1153.33 12.26 L1152.14 11.09 L1150.89 9.98 L1149.59 8.94 L1148.23 7.96 L1146.84 7.05 L1145.03 6.01 L1143.54 5.26 L1142.01 4.59 L1140.45 3.99 L1138.47 3.35 L1136.45 2.83 L1134.81 2.50 L1133.16 2.26 L1131.50 2.09 L1129.00 2.00 L992.00 2.00 L989.36 2.10 L999.91 25.80 L1129.06 25.80 L1130.16 25.94 L1131.19 26.31 L1132.17 26.93 L1132.94 27.72 L1133.41 28.44 L1133.73 29.17 L1133.94 30.01 L1134.00 30.80 L1134.00 150.20 L1133.95 150.87 L1133.82 151.53 L1133.60 152.17 L1133.29 152.77 L1132.54 153.74 L1131.57 154.49 L1130.97 154.80 L1130.39 155.00 L1129.18 155.20 L1057.52 155.20Z"/></svg>
+  <h2 class="big">Ваша машина готова.</h2>
+  <div class="row">
+    <a class="btn wa" href="https://api.whatsapp.com/send?phone=33759709887">WhatsApp +33 7 59 70 98 87</a>
+    <a class="btn ghost" href="https://www.instagram.com/driviorent/">Instagram</a>
+    <a class="btn ghost" href="https://www.tiktok.com/@drivio.riviera">TikTok</a>
+  </div>
+  <div class="base"><span>© 2026 DRIVIO · Монако · Ницца · Канны · Сен-Тропе</span><span><a href="/legal.html#mentions">Правовая информация</a><a href="/legal.html#privacy">Конфиденциальность</a><a href="/legal.html#terms">Условия</a></span></div>
+</div></footer>
+
+<script>
+{
+// Real data. Plates come from FLEXI; specs from the makers' official figures.
+const FLEXI_URL = 'https://flexi-crm.pro/api/public/lux-fleet';
+const WA = '33759709887';
+const CARS = [
+  {id:'urus', btn:'urus', side:'front', inside:'int-urus', brand:'Lamborghini', model:'Urus', variant:'Arancio', year:2025, word:'URUS', acc:'#ff7a00', img:'urus', snd:'/audio/urus-start.mp3?v=4', px:[1195,457], wheels:[[178,255,136,68.0,68.0,90,[["disc",1],["cal",0],["spk",1]]],[883,254,138,69.0,69.0,91,[["disc",1],["cal",0],["spk",1]]]], len:5.12, price:1250,
+   specs:[['Top speed','305 km/h'],['0–100 km/h','3.6 s'],['Power','650 hp']], units:[{plate:'YM 9738'}]},
+  {id:'g63-emerald', btn:'amg', side:'front', inside:'int-g63', brand:'Mercedes-AMG', model:'G 63', variant:'Emerald Green', year:2024, word:'G 63', acc:'#0d4636', img:'g63-emerald', snd:'/audio/g63-start.mp3?v=4', px:[1080,502], wheels:[[153,308,140,70.0,70.0,92,[["spk",1]]],[809,311,134,67.0,67.0,88,[["spk",1]]]], len:4.87, price:750,
+   specs:[['Top speed','220 km/h'],['0–100 km/h','4.5 s'],['Power','585 hp']], units:[{plate:'TU 6333'}]},
+  {id:'g63-black', btn:'amg', side:'front', inside:'int-g63', brand:'Mercedes-AMG', model:'G 63', variant:'Obsidian', year:2026, word:'G 63', acc:'#1b1c1e', img:'g63-black', snd:'/audio/g63-black-start.mp3?v=1', px:[1098,511], wheels:[[165,317,136,68.0,68.0,90,[["spk",1]]],[822,314,142,71.0,71.0,94,[["spk",1]]]], len:4.87, price:750,
+   specs:[['Top speed','220 km/h'],['0–100 km/h','4.4 s'],['Power','585 hp']], units:[{plate:'M VO 3301'}]},
+  {id:'porsche', btn:'porsche', side:'back', inside:'int-porsche', brand:'Porsche', model:'911 Carrera', variant:'Cabriolet', year:2026, word:'911', acc:'#2a2b2e', img:'porsche', snd:'/audio/porsche-start.mp3?v=4', px:[1190,397], wheels:[[218,200,136,68.0,68.0,90,[["disc",1],["cal",0],["spk",1]]],[858,205,130,65.0,65.0,86,[["disc",1],["cal",0],["spk",1]]]], len:4.54, price:null,
+   specs:[['Top speed','291 km/h'],['0–100 km/h','4.3 s'],['Power','394 hp']], units:[{plate:'M OJ 491'}]},
+  {btn:null, side:'front', id:'vclass-740', inside:'int-v-white-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'White leather', year:2026, trim:'White leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+   specs:[['Seats','8'],['Interior','White leather'],['Ideal for','Transfers']], units:[{plate:'M TO 740'}]},
+  {btn:null, side:'front', id:'vclass-976', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+   specs:[['Seats','8'],['Interior','Black leather'],['Ideal for','Transfers']], units:[{plate:'M QP 976'}]},
+  {btn:null, side:'front', id:'vclass-192', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+   specs:[['Seats','8'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M CO 192'}]},
+  {btn:null, side:'front', id:'vclass-179', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+   specs:[['Seats','8'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M PO 179'}]},
+  {btn:null, side:'front', id:'vclass-386', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+   specs:[['Seats','8'],['Interior','Black leather'],['Ideal for','Transfers']], units:[{plate:'M LO 386'}]}
+];
+
+// Dates (local, never UTC)
+const pad = n => String(n).padStart(2,'0');
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse = s => { const [y,m,d] = s.split('-').map(Number); return new Date(y,m-1,d); };
+const add = (d,n) => { const x = new Date(d); x.setDate(x.getDate()+n); return x; };
+const today = new Date(); today.setHours(0,0,0,0);
+const LANG = document.documentElement.lang, FR = LANG === 'fr', RU = LANG === 'ru', LOC = FR ? 'fr-FR' : RU ? 'ru-RU' : 'en-GB';
+const L = (en, fr, ru) => RU ? ru : FR ? fr : en;                       // pick the phrase for this page
+const dn = n => RU ? (n%10===1&&n%100!==11 ? 'день' : n%10>=2&&n%10<=4&&(n%100<12||n%100>14) ? 'дня' : 'дней') : FR ? (n>1?'jours':'jour') : (n>1?'days':'day');
+const TR_RU = {'Top speed':'Макс. скорость','Power':'Мощность','Seats':'Мест','Interior':'Салон','Ideal for':'Идеально для','Transfers':'Трансферов','0–100 km/h':'0–100 км/ч',
+  'White leather':'Белая кожа','Black leather':'Чёрная кожа','Black fabric':'Чёрная ткань','On request':'По запросу','Emerald Green':'Изумрудный','Obsidian':'Обсидиан','Cabriolet':'Кабриолет','Any':'Любой'};
+const TR = {'Top speed':'Vitesse max','Power':'Puissance','Seats':'Places','Interior':'Intérieur','Ideal for':'Idéal pour','Transfers':'Transferts',
+  'White leather':'Cuir blanc','Black leather':'Cuir noir','Black fabric':'Tissu noir','On request':'Sur demande','Emerald Green':'Vert émeraude','Obsidian':'Obsidienne','Any':'Tous'};
+const t = s => FR && TR[s] || RU && TR_RU[s] || s;
+const num = v => FR ? String(v).replace(/(\d)\.(\d)/,'$1,$2').replace(/ hp$/,' ch') : RU ? String(v).replace(/(\d)\.(\d)/,'$1,$2').replace(/ hp$/,' л.с.').replace(/ km\/h$/,' км/ч').replace(/ s$/,' с') : v;   // 3.6 s → 3,6 s, 650 hp → 650 ch
+const fmt = d => d.toLocaleDateString(LOC,{day:'numeric',month:'short'});
+
+// Sample availability for the preview, relative to today so it never goes stale
+function demo(){
+  const r = (a,b) => ({from:iso(add(today,a)), to:iso(add(today,b))});
+  const S = {
+    'YM 9738':  {status:'rented',  busy:[r(-2,3)]},
+    'TU 6333':  {status:'available',busy:[r(9,13)]},
+    'M VO 3301':{status:'service', busy:[r(0,2)]},
+    'M OJ 491': {status:'available',busy:[r(5,7)]},
+    'M TO 740': {status:'available',busy:[]},
+    'M QP 976': {status:'rented',  busy:[r(-4,8)]},
+    'M CO 192': {status:'available',busy:[r(3,5)]},
+    'M PO 179': {status:'available',busy:[]},
+    'M LO 386': {status:'rented',  busy:[r(-1,1)]}
+  };
+  return Object.entries(S).map(([plate,v]) => ({plate,...v,freeFrom:v.status==='available'?null:v.busy[0].to}));
+}
+
+let AV = {}, live = false;
+const state = window.claude?.hot?.data?.s || {filter:'all', open:{}, days:{}, start:{}, trim:{}};
+
+const unitFree = (u,start,days) => {
+  const a = AV[u.plate]; if (!a) return null;
+  const end = add(start,days);
+  return !a.busy.some(b => parse(b.from) < end && start <= parse(b.to));
+};
+const nextFree = (u,days) => {
+  for (let i=0;i<120;i++){ const s = add(today,i); if (unitFree(u,s,days)) return s; }
+  return null;
+};
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+function status(c){
+  if (!Object.keys(AV).length) return {cls:'ask', text:L('Ask availability','Sur demande','По запросу'), now:false};
+  const free = c.units.filter(u => AV[u.plate]?.status==='available');
+  if (c.units.length>1) {
+    if (free.length) return {cls:'ok', text:L(`${free.length} of ${c.units.length} available now`,`${free.length} sur ${c.units.length} disponibles`,`Свободно ${free.length} из ${c.units.length}`), now:true};
+  } else if (free.length) return {cls:'ok', text:L('Available now','Disponible','Свободна'), now:true};
+  const back = c.units.map(u => AV[u.plate]?.freeFrom).filter(Boolean).sort()[0];
+  return {cls:'wait', text: back ? L(`Back on ${fmt(add(parse(back),1))}`,`De retour le ${fmt(add(parse(back),1))}`,`Освободится ${fmt(add(parse(back),1))}`) : L('Ask availability','Sur demande','По запросу'), now:false};
+}
+
+// Wheels are layered like the real thing: brake disc (turns), caliper (stays), spokes (turn).
+// What shows through the spokes (wheel arch, floor) is part of the still car picture.
+function wheels(c){
+  const [W,H] = c.px;
+  return c.wheels.map(([ox,oy,d,cx,cy,R,layers],i) => layers.map(([name,turns]) =>
+    (name==='spk' ? ['ghost','rot'] : [turns?'rot':'still']).map(k =>
+    `<img class="wh ${k}" src="/img/${c.img}-w${i}-${name}.webp" alt="" style="left:${ox/W*100}%;top:${oy/H*100}%;width:${d/W*100}%;transform-origin:${cx/d*100}% ${cy/d*100}%">`
+    ).join('')
+  ).join('')).join('');
+}
+
+// One motion engine: car position (in car widths) and wheel turn stay locked together
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const motion = new Map();
+const easeOut = t => 1-(1-t)**4, easeInOut = t => t<.5 ? 4*t**3 : 1-(-2*t+2)**3/2;
+function place(m){
+  m.car.style.transform = `translateX(${-50 + m.pos*100}%)`;
+  const deg = m.pos * m.k * 57.2958;
+  m.rims.forEach(r => r.style.transform = `rotate(${deg}deg)`);
+  // motion blur: a faint copy of the spokes trails behind while the wheel spins fast
+  const v = m.last==null ? 0 : deg - m.last; m.last = deg;
+  const o = Math.min(.5, Math.abs(v)/12);
+  m.ghosts.forEach(g => { g.style.transform = `rotate(${deg - v*.7}deg)`; g.style.opacity = o; });
+  m.onstep?.(m);
+}
+function drive(el, to, dur, ease){
+  const m = motion.get(el); if (!m) return Promise.resolve();
+  if (RM){ m.pos = to; place(m); return Promise.resolve(); }
+  const from = m.pos, t0 = performance.now(); m.run = (m.run||0)+1; const id = m.run;
+  return new Promise(done => {
+    const step = now => { if (id!==m.run) return done();
+      const t = Math.min(1,(now-t0)/dur); m.pos = from + (to-from)*ease(t); place(m);
+      if (t<1) requestAnimationFrame(step); else { m.last=null; place(m); done(); } };
+    requestAnimationFrame(step);
+  });
+}
+function rig(el, c){
+  const car = el.querySelector('.car');
+  // rolling: one car width of travel turns the wheel by W / R radians
+  const R = c.wheels.reduce((a,w)=>a+w[5],0)/c.wheels.length;
+  const m = {car, rims:[...car.querySelectorAll('.rot')], ghosts:[...car.querySelectorAll('.ghost')], pos:-0.75, k:c.px[0]/R};
+  motion.set(el, m); place(m);
+  const st = el.querySelector('.stage');
+  const idle = () => el.classList.contains('in') && !m.entering && !st.classList.contains('open') && !st.classList.contains('busy');
+  st.addEventListener('pointerenter', () => idle() && drive(el, .06, 1000, easeInOut));
+  st.addEventListener('pointerleave', () => idle() && drive(el, 0, 1000, easeInOut));
+}
+
+// Stencil letters: every letter gets its own two cuts, like the lettering on a supercar maker's site
+function stencil(text){
+  let n = 0;  // letters are counted across words so cuts keep alternating
+  return text.split(' ').map(w => `<span style="white-space:nowrap">${letters(w, (n += w.length + 1) - w.length - 1)}</span>`).join(' ');
+}
+function letters(text, start){
+  return [...text].map((c,j) => { const ch = c, i = start + j;
+    if (ch===' ') return '<i>&nbsp;</i>';
+    const h = (ch.charCodeAt(0)*73 + i*151) % 997;
+    // one clean cut per letter: alternately a level slit and a slanted one
+    const slant = i%2===1;
+    const a1 = slant ? (h%2 ? 118 : 62) + h%8 : 176 + h%9;
+    const y1 = slant ? 34 + h%12 : 33 + h%11;
+    const x2 = -50, a2 = 90;
+    return `<i style="--a1:${a1}deg;--y1:${y1}%;--a2:${a2}deg;--x2:${x2}%;--gw:${slant?6:5}%;transition-delay:${(i*.05).toFixed(2)}s,${(i*.05).toFixed(2)}s,${(i*.05).toFixed(2)}s">${esc(ch)}</i>`;
+  }).join('');
+}
+
+function card(c){
+  const st = status(c);
+  const word = stencil(c.word);
+  const w = (78*c.len/5.14).toFixed(1);
+  const trims = c.units.length>1 ? [...new Set(c.units.map(u=>u.trim).filter(Boolean))] : [];
+  return `<article class="card" id="c-${c.id}" style="--acc:${c.acc}" data-now="${st.now}">
+    <div class="stage">
+      <div class="name st" aria-hidden="true">${word}</div>
+      <div class="car" style="--w:${w}%;--ar:${c.px[0]/c.px[1]}"><img class="body" src="/img/${c.img}.webp" alt="${esc(c.brand+' '+c.model+' '+t(c.variant))}${L(', side view',', vue de profil',', вид сбоку')}">${wheels(c)}</div>
+      <span class="pill ${st.cls}">${esc(st.text)}</span>
+      ${c.btn ? `<button class="cst cst-${c.btn} ${c.side}" data-car="${c.id}" aria-pressed="false" aria-label="${L('Start the '+esc(c.model)+' engine','Démarrer le moteur, '+esc(c.model),'Завести двигатель, '+esc(c.model))}${c.snd?L(' (plays sound)',' (avec son)',' (со звуком)'):''}"><span class="led"></span><span class="vh">${L('Engine start stop','Démarrage moteur','Запуск двигателя')}</span></button>` : ''}
+      ${c.inside?`<div class="inside"><img src="/img/${c.inside}.webp" alt="${L(esc(c.brand+' '+c.model)+' interior','Intérieur '+esc(c.brand+' '+c.model),'Салон '+esc(c.brand+' '+c.model))}" loading="lazy"></div>
+      <span class="icap">${esc(c.trim ? L(c.trim+' interior','Intérieur '+t(c.trim).toLowerCase(),'Салон: '+t(c.trim).toLowerCase()) : t('Interior'))}</span>
+      <button class="inb" data-in="${c.id}" aria-pressed="false">${L('Inside','Intérieur','Салон')}</button>`:''}
+    </div>
+    <div class="bar">
+      <div class="who"><b>${esc(c.brand.toUpperCase())}</b><span>${esc(c.model)}</span><em>${'trim' in c ? '' : esc(t(c.variant))+' · '}${c.year}</em></div>
+      <div class="specs">${c.specs.map(s=>`<div>${esc(t(s[0]))}<b>${s[0]==='Interior'&&c.trim?`<i class="sw" style="background:${/White/.test(c.trim)?'#efe8dc':'#1c1c1e'}"></i>`:''}${esc(num(t(s[1])))}</b></div>`).join('')}</div>
+      <div class="price">${c.price?L('From','À partir de','От')+'<b>'+c.price.toLocaleString(LOC)+' €<small style="font-size:13px;font-weight:500;color:var(--cmute)"> / '+L('day','jour','сутки')+'</small></b>':L('Price<b>On request</b>','Prix<b>Sur demande</b>','Цена<b>По запросу</b>')}</div>
+      <button class="plus" data-id="${c.id}" aria-expanded="false" aria-controls="p-${c.id}" aria-label="${L('Book','Réserver','Забронировать')} ${esc(c.model)}"><em>${L('Dates &amp; price','Dates et prix','Даты и цена')}</em><span>+</span></button>
+    </div>
+    <div class="panel" id="p-${c.id}"><div><div class="in2">
+      <div><h4>${L('Your dates','Vos dates','Ваши даты')}</h4>
+        <div class="ctl"><input type="date" id="d-${c.id}" aria-label="${L('Start date','Date de début','Дата начала')}">
+          <div class="step"><button data-dd="-1" data-id="${c.id}" aria-label="${L('Fewer days','Moins de jours','Меньше дней')}">−</button><output id="n-${c.id}"></output><button data-dd="1" data-id="${c.id}" aria-label="${L('More days','Plus de jours','Больше дней')}">+</button></div></div>
+        ${trims.length?`<h4 style="margin-top:20px">${t('Interior')}</h4><div class="chips" id="t-${c.id}"></div>`:''}
+      </div>
+      <div><h4>${L('Included','Inclus','Включено')}</h4><p>${L('Delivery and collection on the Riviera: hotel, villa or airport. Deposit, mileage and insurance terms are confirmed with your booking.','Livraison et reprise sur la Côte d’Azur : hôtel, villa ou aéroport. Caution, kilométrage et assurance sont confirmés lors de la réservation.','Доставка и возврат по Лазурному Берегу: отель, вилла или аэропорт. Залог, пробег и страховка подтверждаются при бронировании.')}</p></div>
+      <div class="total" id="tot-${c.id}"></div>
+    </div></div></div>
+  </article>`;
+}
+
+function fill(c){
+  const days = state.days[c.id] || (c.id.startsWith('vclass')?1:3);
+  const start = state.start[c.id] ? parse(state.start[c.id]) : today;
+  const dIn = document.getElementById('d-'+c.id);
+  dIn.min = iso(today); dIn.value = iso(start);
+  document.getElementById('n-'+c.id).textContent = days + ' ' + dn(days);
+  // which unit(s) can do it
+  let units = c.units;
+  const tEl = document.getElementById('t-'+c.id);
+  if (tEl){
+    const trims = [...new Set(c.units.map(u=>u.trim).filter(Boolean))];
+    const pick = state.trim[c.id] || 'Any';
+    tEl.innerHTML = ['Any',...trims].map(t=>{
+      const us = t==='Any'?c.units:c.units.filter(u=>u.trim===t);
+      const ok = us.some(u=>unitFree(u,start,days)!==false);
+      return `<button data-trim="${esc(t)}" data-id="${c.id}" aria-pressed="${t===pick}" style="--dot:${ok?'var(--ok)':'var(--warn)'}"><i></i>${esc(FR&&TR[t]||RU&&TR_RU[t]||t)}</button>`;
+    }).join('');
+    if (pick!=='Any') units = c.units.filter(u=>u.trim===pick);
+  }
+  const known = Object.keys(AV).length>0;
+  const ok = units.some(u=>unitFree(u,start,days));
+  const end = add(start,days);
+  let note = '', bad = false;
+  if (!known) note = L('We confirm availability on WhatsApp within minutes.','Nous confirmons la disponibilité sur WhatsApp en quelques minutes.','Подтвердим наличие в WhatsApp за несколько минут.');
+  else if (ok) note = L(`Free from ${fmt(start)} to ${fmt(end)}.`,`Libre du ${fmt(start)} au ${fmt(end)}.`,`Свободна с ${fmt(start)} по ${fmt(end)}.`);
+  else { bad = true; const n = units.map(u=>nextFree(u,days)).filter(Boolean).sort((a,b)=>a-b)[0];
+    note = n ? L(`Booked on these dates. Next free: ${fmt(n)} to ${fmt(add(n,days))}.`,`Réservée à ces dates. Prochaine disponibilité : du ${fmt(n)} au ${fmt(add(n,days))}.`,`На эти даты занята. Ближайшие свободные: с ${fmt(n)} по ${fmt(add(n,days))}.`) : L('Booked on these dates. Ask us for other options.','Réservée à ces dates. Demandez-nous d’autres options.','На эти даты занята. Напишите нам, предложим варианты.'); }
+  const total = c.price ? (c.price*days).toLocaleString(LOC)+' €' : t('On request');
+  const trim = tEl && state.trim[c.id] && state.trim[c.id]!=='Any' ? `, ${state.trim[c.id].toLowerCase()} interior` : '';
+  const msg = RU
+    ? `Здравствуйте, DRIVIO! Хочу забронировать ${c.brand} ${c.model} ${c.year} ${c.trim ? '(салон: '+t(c.trim).toLowerCase()+')' : t(c.variant)} с ${fmt(start)} на ${days} ${dn(days)} (до ${fmt(end)}).`
+    : FR
+    ? `Bonjour DRIVIO, je souhaite réserver la ${c.brand} ${c.model} ${c.year} ${c.trim ? '(intérieur '+t(c.trim).toLowerCase()+')' : t(c.variant)} à partir du ${fmt(start)} pour ${days} jour${days>1?'s':''} (jusqu’au ${fmt(end)}).`
+    : `Hello DRIVIO, I would like to book the ${c.year} ${c.brand} ${c.model} ${c.trim ? '('+c.trim.toLowerCase()+' interior)' : c.variant} from ${fmt(start)} for ${days} day${days>1?'s':''} (until ${fmt(end)}).`;
+  document.getElementById('tot-'+c.id).innerHTML =
+    `<h4>${L('Total for','Total pour','Итого за')} ${days} ${dn(days)}</h4><b>${esc(total)}</b><div class="note${bad?' bad':''}">${esc(note)}</div>
+     <a class="btn" href="https://api.whatsapp.com/send?phone=${WA}&text=${encodeURIComponent(msg)}">${L('Book on WhatsApp','Réserver sur WhatsApp','Забронировать в WhatsApp')}</a>`;
+}
+
+const list = document.getElementById('list');
+// the first roll-in always finishes; a hover that started meanwhile is applied afterwards
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ const el = e.target, m = motion.get(el), st = el.querySelector('.stage');
+  el.classList.add('in'); if (m) m.entering = true;
+  setTimeout(() => drive(el, 0, 2000, easeOut).then(() => { if (!m) return; m.entering = false;
+    if (st.matches(':hover') && !st.classList.contains('open') && !st.classList.contains('busy')) drive(el, .06, 1000, easeInOut); }), 180);
+  io.unobserve(el); } }), {threshold:.18});
+
+function render(){
+  list.innerHTML = CARS.map(card).join('');
+  CARS.forEach(c => { fill(c); const el = document.getElementById('c-'+c.id); rig(el, c);
+    if (state.open[c.id]) { el.classList.add('open'); el.querySelector('.plus').setAttribute('aria-expanded','true'); }
+    io.observe(el); });
+  applyFilter();
+  const freeNow = CARS.reduce((n,c)=>n+c.units.filter(u=>AV[u.plate]?.status==='available').length,0);
+  document.getElementById('sum').textContent = Object.keys(AV).length ? L(`${freeNow} of 9 cars available today.`,`${freeNow} voitures sur 9 disponibles aujourd’hui.`,`Свободно сегодня: ${freeNow} из 9.`) : L('Nine cars. Ask us for availability.','Neuf voitures. Disponibilité sur demande.','Девять машин. Наличие уточняйте.');
+  document.getElementById('heroTag').innerHTML = Object.keys(AV).length ? L(`<b>${freeNow} cars available today</b><b>From 350 € / day</b>`,`<b>${freeNow} voitures disponibles aujourd’hui</b><b>Dès 350 € / jour</b>`,`<b>Свободно сегодня: ${freeNow}</b><b>От 350 € / сутки</b>`) : L('<b>From 350 € / day</b>','<b>Dès 350 € / jour</b>','<b>От 350 € / сутки</b>');
+  document.getElementById('demo').hidden = live || /driviorent\.com$/.test(location.hostname);
+}
+function applyFilter(){
+  document.getElementById('fAll').setAttribute('aria-pressed', state.filter==='all');
+  document.getElementById('fNow').setAttribute('aria-pressed', state.filter==='now');
+  list.querySelectorAll('.card').forEach(el => el.hidden = state.filter==='now' && el.dataset.now!=='true');
+}
+const save = () => window.claude?.hot?.snapshot?.(() => ({s:state}));
+
+list.addEventListener('click', e => {
+  const p = e.target.closest('.plus'), dd = e.target.closest('[data-dd]'), tr = e.target.closest('[data-trim]');
+  if (p){ const id = p.dataset.id, el = document.getElementById('c-'+id), o = !el.classList.contains('open');
+    el.classList.toggle('open',o); p.setAttribute('aria-expanded',o); state.open[id]=o; }
+  if (dd){ const id = dd.dataset.id; const c = CARS.find(x=>x.id===id);
+    state.days[id] = Math.min(30,Math.max(1,(state.days[id]||(id.startsWith('vclass')?1:3))+Number(dd.dataset.dd))); fill(c); }
+  if (tr){ const id = tr.dataset.id; state.trim[id] = tr.dataset.trim; fill(CARS.find(x=>x.id===id)); }
+  save();
+});
+// Inside: the car backs up a touch, then pulls away hard and drags the cabin in behind it.
+// Outside: the car drives back in from the left and pushes the cabin out ahead of it.
+const easeIn = t => t*t*t, easeOutC = t => 1-(1-t)**3;
+function sheet(st, el, mode, x0){
+  const m = motion.get(el), ins = st.querySelector('.inside');
+  m.onstep = () => {
+    const W = st.clientWidth, sb = st.getBoundingClientRect(), cb = m.car.getBoundingClientRect();
+    const rear = cb.left - sb.left + cb.width*.05;
+    // the cabin's right edge follows the car's rear: it comes in behind the car, and leaves to the left as the car reverses back in
+    const k = Math.max(0, Math.min(1, (rear - x0)/(W - x0)));
+    const edge = mode==='pull' ? Math.max(0, rear - x0*(1-k)**3) : W*k;
+    ins.style.transform = `translateX(${Math.min(0, edge - W)}px)`;
+  };
+  m.onstep(m);
+}
+async function inside(btn){
+  const st = btn.closest('.stage'), el = st.closest('.card'), m = motion.get(el);
+  if (!m || st.classList.contains('busy')) return;
+  const W = st.clientWidth, cw = m.car.getBoundingClientRect().width, opening = !st.classList.contains('open');
+  st.classList.add('busy'); btn.setAttribute('aria-pressed', opening);
+  if (opening){
+    const sb = st.getBoundingClientRect(), rear0 = m.car.getBoundingClientRect().left - sb.left + cw*.05;
+    sheet(st, el, 'pull', rear0);
+    await drive(el, -.07, 650, easeInOut);                       // a short roll back
+    await drive(el, .5 + W/(2*cw) + .1, 1100, easeIn);           // then away, accelerating
+    st.classList.add('open'); btn.textContent = L('Outside','Extérieur','Снаружи');
+  } else {
+    const rear0 = W/2 - .5*cw + cw*.05;                          // where the rear ends up when parked
+    sheet(st, el, 'back', rear0);
+    st.classList.remove('open');
+    await drive(el, 0, 1500, easeOutC);                          // reverses back in from the right and stops
+    btn.textContent = L('Inside','Intérieur','Салон');
+  }
+  m.onstep = null; st.classList.remove('busy');
+}
+list.addEventListener('click', e => { const b = e.target.closest('.inb'); if (b) inside(b); });
+
+list.addEventListener('change', e => {
+  if (e.target.type==='date' && e.target.value){ const id = e.target.id.slice(2); state.start[id] = e.target.value; fill(CARS.find(x=>x.id===id)); save(); }
+});
+document.getElementById('fAll').onclick = () => { state.filter='all'; applyFilter(); save(); };
+document.getElementById('fNow').onclick = () => { state.filter='now'; applyFilter(); save(); };
+
+// Engine start in each card: the car idles (and plays its own recording where we have one). One engine at a time.
+{
+  let ctx = null, cur = null; const bufs = {}, REVS = {urus:[[.95,.7]]};
+  const getBuf = async url => { ctx ||= new (window.AudioContext||window.webkitAudioContext)(); await ctx.resume();
+    return bufs[url] ||= fetch(url).then(r => r.arrayBuffer()).then(b => ctx.decodeAudioData(b)); };
+  function off(e, fade=true){
+    if (!e) return; const {btn, st, src, gain} = e; e.timers.forEach(clearTimeout);
+    btn.setAttribute('aria-pressed','false'); st.classList.remove('running','revving');
+    if (src){ const t = ctx.currentTime; if (fade){ src.playbackRate.setValueAtTime(1,t); src.playbackRate.linearRampToValueAtTime(.55,t+.9); gain.gain.setValueAtTime(gain.gain.value,t); gain.gain.linearRampToValueAtTime(0,t+.9); src.stop(t+.95); } else src.stop(); }
+    if (cur === e) cur = null;
+  }
+  async function on(btn){
+    const st = btn.closest('.stage'), c = CARS.find(x => x.id === btn.dataset.car);
+    off(cur);
+    const e = cur = {btn, st, timers:[]};
+    btn.setAttribute('aria-pressed','true'); st.classList.add('running');
+    if (c.snd){
+      try {
+        const buf = await getBuf(c.snd); if (cur !== e) return;
+        const src = ctx.createBufferSource(), gain = ctx.createGain(); src.buffer = buf; src.connect(gain).connect(ctx.destination);
+        src.onended = () => { if (cur === e) off(e, false); };
+        src.start(); e.src = src; e.gain = gain;
+        (REVS[c.id]||[]).forEach(([a,d]) => e.timers.push(setTimeout(() => st.classList.add('revving'), a*1000), setTimeout(() => st.classList.remove('revving'), (a+d)*1000)));
+      } catch (err) { off(e, false); }
+    } else e.timers.push(setTimeout(() => off(e), 6000));     // no recording yet: a short silent idle
+  }
+  list.addEventListener('click', ev => { const b = ev.target.closest('.cst'); if (!b) return; if (cur && cur.btn === b) off(cur); else on(b); });
+}
+
+// Language switch: remember the choice so we never override it
+document.querySelectorAll('.lang a').forEach(a => a.addEventListener('click', () => { try { localStorage.setItem('lang', a.dataset.lang); } catch(e){} }));
+
+// Hero film: the wide cut on landscape screens, the vertical one on phones; a still for reduced motion
+{
+  const v = document.getElementById('hv'), tall = matchMedia('(max-aspect-ratio: 1/1)').matches;
+  v.poster = tall ? '/video/poster-tall.jpg' : '/video/poster-wide.jpg';
+  if (!RM){ v.src = tall ? '/video/hero-tall.mp4' : '/video/hero-wide.mp4'; v.play().catch(() => {}); }
+}
+
+// Hero: stencil title, and the cars come closer as you scroll
+{
+  const nav = document.getElementById('nav'), t = document.getElementById('htitle'), hc = document.getElementById('hc'), z = document.getElementById('zoom'), shot = hc.parentElement;
+  t.innerHTML = stencil(t.textContent);
+  requestAnimationFrame(() => setTimeout(() => t.classList.add('cut'), 120));
+  if (RM) addEventListener('scroll', () => nav.classList.toggle('top', scrollY < 40), {passive:true});
+  if (!RM){
+    let ticking = false;
+    const upd = () => { ticking = false; nav.classList.toggle('top', scrollY < 40);
+      const p = Math.min(1, Math.max(0, scrollY / shot.offsetHeight));
+      z.style.transform = `scale(${1 + p*.16}) translateY(${p*3}%)`;
+      hc.style.translate = `0 ${-p*90}px`; hc.style.opacity = 1 - p*1.4; };
+    addEventListener('scroll', () => { if (!ticking){ ticking = true; requestAnimationFrame(upd); } }, {passive:true});
+    upd();
+  }
+}
+
+// Live data from FLEXI; this preview cannot reach it, so it falls back to sample data
+const useData = rows => { AV = {}; rows.forEach(r => AV[r.plate] = {status:r.status, freeFrom:r.freeFrom, busy:r.busy||[]}); };
+fetch(FLEXI_URL).then(r => r.ok ? r.json() : Promise.reject()).then(d => { useData(d.cars); live = true; render(); })
+  .catch(() => { useData(/driviorent\.com$/.test(location.hostname) ? [] : demo()); render(); });
+}
+</script>
+</body>
+</html>
