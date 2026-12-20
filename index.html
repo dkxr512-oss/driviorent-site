@@ -138,7 +138,8 @@ nav.top .links a:hover{background:rgba(248,248,220,.12)}
 .stage .car{z-index:5}
 .cst{position:absolute;z-index:6;top:calc(52% - 52px);width:104px;aspect-ratio:1;border:0;padding:0;cursor:pointer;background:var(--btn) center/100% 100% no-repeat;filter:drop-shadow(0 12px 14px rgba(0,0,0,.28)) drop-shadow(0 2px 3px rgba(0,0,0,.2));transition:transform .08s,filter .3s,opacity .4s}
 .cst.front{right:3.2%}.cst.back{left:3.2%}
-.cst:active{transform:scale(.95)}
+.cst{will-change:transform;transform:translateZ(0);backface-visibility:hidden}
+.cst:active{transform:translateZ(0) scale(.95)}
 .cst .led{position:absolute;left:var(--ledx,50%);top:var(--ledy,27%);width:3.4%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--ledoff,#5a0b0e);transition:background .25s,box-shadow .25s}
 .cst[aria-pressed=true] .led{background:#fff6e0;box-shadow:0 0 4px #fff,0 0 10px #ffb347}
 .cst[aria-pressed=true]{filter:drop-shadow(0 12px 14px rgba(0,0,0,.28)) drop-shadow(0 0 14px var(--glow,rgba(224,18,26,.55)))}
@@ -254,15 +255,15 @@ const CARS = [
    specs:[['Top speed','220 km/h'],['0–100 km/h','4.4 s'],['Power','585 hp']], units:[{plate:'M VO 3301'}]},
   {id:'porsche', btn:'porsche', side:'back', inside:'int-porsche', brand:'Porsche', model:'911 Carrera', variant:'Cabriolet', year:2026, word:'911', acc:'#2a2b2e', img:'porsche', snd:'audio/porsche-start.mp3', px:[1190,397], wheels:[[218,200,136,68.0,68.0,90,[["disc",1],["cal",0],["spk",1]]],[858,205,130,65.0,65.0,86,[["disc",1],["cal",0],["spk",1]]]], len:4.54, price:null,
    specs:[['Top speed','291 km/h'],['0–100 km/h','4.3 s'],['Power','394 hp']], units:[{plate:'M OJ 491'}]},
-  {btn:'mb', side:'front', id:'vclass-740', inside:'int-v-white-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'White leather', year:2026, trim:'White leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+  {btn:null, side:'front', id:'vclass-740', inside:'int-v-white-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'White leather', year:2026, trim:'White leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
    specs:[['Seats','8'],['Interior','White leather'],['Ideal for','Transfers']], units:[{plate:'M TO 740'}]},
-  {btn:'mb', side:'front', id:'vclass-976', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+  {btn:null, side:'front', id:'vclass-976', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
    specs:[['Seats','8'],['Interior','Black leather'],['Ideal for','Transfers']], units:[{plate:'M QP 976'}]},
-  {btn:'mb', side:'front', id:'vclass-192', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+  {btn:null, side:'front', id:'vclass-192', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
    specs:[['Seats','8'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M CO 192'}]},
-  {btn:'mb', side:'front', id:'vclass-179', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+  {btn:null, side:'front', id:'vclass-179', inside:'int-v-black-fabric', brand:'Mercedes-Benz', model:'V-Class', variant:'Black fabric', year:2026, trim:'Black fabric', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
    specs:[['Seats','8'],['Interior','Black fabric'],['Ideal for','Transfers']], units:[{plate:'M PO 179'}]},
-  {btn:'mb', side:'front', id:'vclass-386', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
+  {btn:null, side:'front', id:'vclass-386', inside:'int-v-black-leather', brand:'Mercedes-Benz', model:'V-Class', variant:'Black leather', year:2026, trim:'Black leather', word:'V-CLASS', acc:'#2c2e31', img:'vclass', px:[1115,456], wheels:[[178,285,126,63.0,63.0,83,[["spk",1]]],[845,284,126,63.0,63.0,83,[["spk",1]]]], len:5.14, price:350,
    specs:[['Seats','8'],['Interior','Black leather'],['Ideal for','Transfers']], units:[{plate:'M LO 386'}]}
 ];
 
@@ -391,7 +392,7 @@ function card(c){
       <div class="name st" aria-hidden="true">${word}</div>
       <div class="car" style="--w:${w}%;--ar:${c.px[0]/c.px[1]}"><img class="body" src="img/${c.img}.webp" alt="${esc(c.brand+' '+c.model+' '+c.variant)}, side view">${wheels(c)}</div>
       <span class="pill ${st.cls}">${esc(st.text)}</span>
-      <button class="cst cst-${c.btn} ${c.side}" data-car="${c.id}" aria-pressed="false" aria-label="Start the ${esc(c.model)} engine${c.snd?' (plays sound)':''}"><span class="led"></span><span class="vh">Engine start stop</span></button>
+      ${c.btn ? `<button class="cst cst-${c.btn} ${c.side}" data-car="${c.id}" aria-pressed="false" aria-label="Start the ${esc(c.model)} engine${c.snd?' (plays sound)':''}"><span class="led"></span><span class="vh">Engine start stop</span></button>` : ''}
       ${c.inside?`<div class="inside"><img src="img/${c.inside}.webp" alt="${esc(c.brand+' '+c.model)} interior" loading="lazy"></div>
       <span class="icap">${esc(c.trim ? c.trim+' interior' : 'Interior')}</span>
       <button class="inb" data-in="${c.id}" aria-pressed="false">Inside</button>`:''}
