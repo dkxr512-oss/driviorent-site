@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://driviorent.com/sitemap.xml
