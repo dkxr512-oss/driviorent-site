@@ -121,7 +121,7 @@ nav.top .links a:hover{background:rgba(248,248,220,.12)}
 .inside img{width:100%;height:100%;object-fit:cover;object-position:50% 52%;display:block}
 .stage.open .inside,.stage.busy .inside{visibility:visible}
 .stage .car{z-index:5}
-.cst{position:absolute;z-index:6;top:52%;translate:0 -50%;width:clamp(70px,8vw,104px);aspect-ratio:1;border:0;padding:0;cursor:pointer;background:var(--btn) center/contain no-repeat;filter:drop-shadow(0 12px 14px rgba(0,0,0,.28)) drop-shadow(0 2px 3px rgba(0,0,0,.2));transition:transform .08s,filter .3s,opacity .4s}
+.cst{position:absolute;z-index:6;top:calc(52% - 52px);width:104px;aspect-ratio:1;border:0;padding:0;cursor:pointer;background:var(--btn) center/100% 100% no-repeat;filter:drop-shadow(0 12px 14px rgba(0,0,0,.28)) drop-shadow(0 2px 3px rgba(0,0,0,.2));transition:transform .08s,filter .3s,opacity .4s}
 .cst.front{right:3.2%}.cst.back{left:3.2%}
 .cst:active{transform:scale(.95)}
 .cst .led{position:absolute;left:var(--ledx,50%);top:var(--ledy,27%);width:3.4%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:var(--ledoff,#5a0b0e);transition:background .25s,box-shadow .25s}
@@ -129,10 +129,12 @@ nav.top .links a:hover{background:rgba(248,248,220,.12)}
 .cst[aria-pressed=true]{filter:drop-shadow(0 12px 14px rgba(0,0,0,.28)) drop-shadow(0 0 14px var(--glow,rgba(224,18,26,.55)))}
 .stage.open .cst,.stage.busy .cst{opacity:0;pointer-events:none}
 @keyframes idle{0%,100%{transform:translate(0,0)}25%{transform:translate(.4px,-.5px)}50%{transform:translate(-.3px,.3px)}75%{transform:translate(.3px,.4px)}}
-.cst-urus{--btn:url(img/btn-lambo.webp);--glow:rgba(224,18,26,.6)}.cst-urus .led{display:none}
-.cst-amg,.cst-mb{--btn:url(img/btn-amg.webp);--ledx:49.5%;--ledy:29.8%;--ledoff:#3b2a12;--glow:rgba(255,190,120,.55)}
-.cst-porsche{--btn:url(img/btn-porsche.webp);--ledx:48.8%;--ledy:28.1%;--ledoff:#3b2a12;--glow:rgba(255,190,120,.55)}
-@media(max-width:760px){.cst{top:62px;translate:none;width:52px}.cst.front{right:14px}.cst.back{left:14px}}
+.cst-urus{--btn:image-set(url(img/btn-lambo-128.webp) 1x,url(img/btn-lambo-256.webp) 2x,url(img/btn-lambo.webp) 3x);--glow:rgba(224,18,26,.6)}.cst-urus .led{display:none}
+.cst-amg,.cst-mb{--btn:image-set(url(img/btn-amg-128.webp) 1x,url(img/btn-amg-256.webp) 2x,url(img/btn-amg.webp) 3x);--ledx:49.5%;--ledy:29.8%;--ledoff:#3b2a12;--glow:rgba(255,190,120,.55)}
+.cst-porsche{--btn:image-set(url(img/btn-porsche-128.webp) 1x,url(img/btn-porsche-256.webp) 2x,url(img/btn-porsche.webp) 3x);--ledx:48.8%;--ledy:28.1%;--ledoff:#3b2a12;--glow:rgba(255,190,120,.55)}
+@media(max-width:1100px){.cst{top:calc(52% - 42px);width:84px}}
+@supports not (background-image:image-set(url(a.png) 1x)){.cst-urus{--btn:url(img/btn-lambo-256.webp)}.cst-amg,.cst-mb{--btn:url(img/btn-amg-256.webp)}.cst-porsche{--btn:url(img/btn-porsche-256.webp)}}
+@media(max-width:760px){.cst{top:62px;width:56px}.cst.front{right:14px}.cst.back{left:14px}}
 .inside{box-shadow:0 0 40px rgba(0,0,0,.12)}
 .inb{position:absolute;z-index:7;top:14px;right:16px;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 16px;border:0;border-radius:999px;background:#121314;color:#fff;font-size:13px;font-weight:600;cursor:pointer;transition:background .3s,transform .3s}
 .inb:hover{transform:translateY(-1px)}.inb::before{content:"";width:14px;height:14px;border-radius:50%;border:1.5px solid currentColor;box-sizing:border-box}
