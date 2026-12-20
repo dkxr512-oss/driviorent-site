@@ -345,7 +345,7 @@ function rig(el, c){
   const m = {car, rims:[...car.querySelectorAll('.rot')], ghosts:[...car.querySelectorAll('.ghost')], pos:-0.75, k:c.px[0]/R};
   motion.set(el, m); place(m);
   const st = el.querySelector('.stage');
-  const idle = () => el.classList.contains('in') && !st.classList.contains('open') && !st.classList.contains('busy');
+  const idle = () => el.classList.contains('in') && !m.entering && !st.classList.contains('open') && !st.classList.contains('busy');
   st.addEventListener('pointerenter', () => idle() && drive(el, .06, 1000, easeInOut));
   st.addEventListener('pointerleave', () => idle() && drive(el, 0, 1000, easeInOut));
 }
@@ -437,7 +437,12 @@ function fill(c){
 }
 
 const list = document.getElementById('list');
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); setTimeout(() => drive(e.target, 0, 2000, easeOut), 180); io.unobserve(e.target); } }), {threshold:.18});
+// the first roll-in always finishes; a hover that started meanwhile is applied afterwards
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ const el = e.target, m = motion.get(el), st = el.querySelector('.stage');
+  el.classList.add('in'); if (m) m.entering = true;
+  setTimeout(() => drive(el, 0, 2000, easeOut).then(() => { if (!m) return; m.entering = false;
+    if (st.matches(':hover') && !st.classList.contains('open') && !st.classList.contains('busy')) drive(el, .06, 1000, easeInOut); }), 180);
+  io.unobserve(el); } }), {threshold:.18});
 
 function render(){
   list.innerHTML = CARS.map(card).join('');
